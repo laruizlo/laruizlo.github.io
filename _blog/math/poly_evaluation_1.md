@@ -4,6 +4,7 @@ title: Evaluating Polynomials Part 1 -- Horner and Estrin weren't naive
 author: Luis A Ruiz Lopez
 category: math
 tags: [Polynomial evaluation, Horner's algorithm, Estrin's algorithm]
+date: 7/10/2025
 ---
 
 I want my first blog entry to be light and easy.
