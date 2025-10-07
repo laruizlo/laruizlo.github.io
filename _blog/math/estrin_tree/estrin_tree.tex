@@ -1,0 +1,114 @@
+\documentclass[tikz, border=2mm]{standalone}
+
+\usetikzlibrary{calc, cd, decorations.pathreplacing, calligraphy}
+
+\begin{document}
+
+	\pagecolor{black}
+	\color{white}
+
+
+	\begin{tikzpicture}
+		\def\leftLimit{-2}
+		\def\upLimit{0}
+		\def\vSeparation{1.4}
+		\def\hSeparation{0.8}
+		\def\hSepBranch{1}
+		\colorlet{dred}{red!80!black}
+		\colorlet{dred2}{red!60!black}
+		\colorlet{dgreen}{green!40!black}
+		\colorlet{dgreen2}{green!60!black}
+
+		\coordinate (level0) at (\leftLimit, \upLimit);
+		\coordinate (level1) at (\leftLimit, \upLimit - \vSeparation);
+		\coordinate (level2) at (\leftLimit, \upLimit - 2*\vSeparation);
+		\coordinate (level3) at (\leftLimit, \upLimit - 3.8*\vSeparation);
+
+		\node[draw=dgreen, rounded corners] (x0) at (level0)	{$v$};
+		\node[draw=dgreen, rounded corners] (x1) at (level1)	{$v^{2}$};
+		\node[draw=dgreen, rounded corners] (x2) at (level2)	{$v^{4}$};
+		\node[draw=dgreen, rounded corners] (x3) at (level3)	{$v^{2^{k}}$};
+		\node (vdots) at ($(level2)!0.5!(level3)$) {$\vdots$};
+
+		% Level 0
+		\node[anchor=west, draw=dred, rounded corners] at ($(level0.east) 	+ (2*\hSeparation, 0)$) 	(poly00) {$a_{0}$};
+		\node[anchor=west, draw=dred, rounded corners] at ($(poly00.east) 	+ (\hSeparation, 0)$) 		(poly01) {$a_{1}$};
+		\node[anchor=west, draw=dred, rounded corners] at ($(poly01.east) 	+ (\hSeparation, 0)$) 		(poly02) {$a_{2}$};
+		\node[anchor=west, draw=dred, rounded corners] at ($(poly02.east) 	+ (\hSeparation, 0)$) 		(poly03) {$a_{3}$};
+		\node[anchor=west, draw=dred, rounded corners] at ($(poly03.east) 	+ (2.5*\hSeparation, 0)$) 	(poly04) {$a_{2^{k}-4}$};
+		\node[anchor=west, draw=dred, rounded corners] at ($(poly04.east) 	+ (\hSeparation, 0)$) 		(poly05) {$a_{2^{k}-3}$};
+		\node[anchor=west, draw=dred, rounded corners] at ($(poly05.east) 	+ (\hSeparation, 0)$) 		(poly06) {$a_{2^{k}-2}$};
+		\node[anchor=west, draw=dred, rounded corners] at ($(poly06.east) 	+ (\hSeparation, 0)$) 		(poly07) {$a_{2^{k}-1}$};
+		
+		% Level 1
+		\node[draw=dred, rounded corners] at ($(poly00.east)!.5!(poly01.west)  	+ (0, 0 |- level1)$) 	(poly10) {$a_{0}+a_{1}v$};
+		\node[draw=dred, rounded corners] at ($(poly02.east)!.5!(poly03.west)	+ (0, 0 |- level1)$) 	(poly11) {$a_{2}+a_{3}v$};
+		\node[draw=dred, rounded corners] at ($(poly04.east)!.5!(poly05.west)	+ (0, 0 |- level1)$) 	(poly12) {$a_{2^{k}-4}+a_{2^{k}-3}v$};
+		\node[draw=dred, rounded corners] at ($(poly06.east)!.5!(poly07.west)	+ (0, 0 |- level1)$) 	(poly13) {$a_{2^{k}-2}+a_{2^{k}-1}v$};
+		
+		% Level 2
+		\node[draw=dred, rounded corners] at ($(poly10.east)!.5!(poly11.west) 	- (0, 0 |- level1) + (0, 0 |- level2)$) (poly20) {$a_{0} + a_{1}v + (a_{2} + a_{3}v)v^{2}$};
+		\node[draw=dred, rounded corners] at ($(poly12.east)!.5!(poly13.west) 	- (0, 0 |- level1) + (0, 0 |- level2)$) (poly21) {$a_{2^{k}-4} + a_{2^{k}-3}v + (a_{2^{k}-2} + a_{2^{k}-1}v)v^{2}$};
+		
+
+		% Level 3
+		\node[draw=dred, rounded corners] at ($(poly20.east |- level3)!.5!(poly21.west |- level3)$) 	(poly30) 
+		{$a_{0} + a_{1}v + \ldots + \Big(a_{2^{k-1}} + a_{2^{k-1}}v + \big(\ldots + a_{2^{k}}v\big)v^{2}\ldots\Big)v^{2^{k-1}}$};
+
+		\coordinate (beizer1) at (0, 0.3);
+		\coordinate (connecting00) at ($(poly20.south |- level2)!0.35!(poly20.south |- level3) + (0.5, 0)$);
+		\coordinate (connecting01) at ($(poly21.south |- level2)!0.35!(poly21.south |- level3) - (0.6, 0)$);
+		\coordinate (connecting10) at ($(poly30.south |- level2)!0.655!(poly30.south |- level3) - (0.5, 0)$);
+		\coordinate (connecting11) at ($(poly30.south |- level2)!0.655!(poly30.south |- level3) + (0.68, 0)$);
+		
+		\draw[color=dred2, -] (poly00.south) .. controls +($-1*(beizer1)$) and +(beizer1) .. (poly10.north);
+		\draw[color=dred2, -] (poly01.south) .. controls +($-1*(beizer1)$) and +(beizer1) .. (poly10.north);
+		\draw[color=dred2, -] (poly02.south) .. controls +($-1*(beizer1)$) and +(beizer1) .. (poly11.north);
+		\draw[color=dred2, -] (poly03.south) .. controls +($-1*(beizer1)$) and +(beizer1) .. (poly11.north);
+		\draw[color=dred2, -] (poly04.south) .. controls +($-1*(beizer1)$) and +(beizer1) .. (poly12.north);
+		\draw[color=dred2, -] (poly05.south) .. controls +($-1*(beizer1)$) and +(beizer1) .. (poly12.north);
+		\draw[color=dred2, -] (poly06.south) .. controls +($-1*(beizer1)$) and +(beizer1) .. (poly13.north);
+		\draw[color=dred2, -] (poly07.south) .. controls +($-1*(beizer1)$) and +(beizer1) .. (poly13.north);
+		\draw[color=dred2, -] (poly10.south) .. controls +($-1*(beizer1)$) and +(beizer1) .. (poly20.north);
+		\draw[color=dred2, -] (poly11.south) .. controls +($-1*(beizer1)$) and +(beizer1) .. (poly20.north);
+		\draw[color=dred2, -] (poly12.south) .. controls +($-1*(beizer1)$) and +(beizer1) .. (poly21.north);
+		\draw[color=dred2, -] (poly13.south) .. controls +($-1*(beizer1)$) and +(beizer1) .. (poly21.north);
+		\draw[color=dred2, -] (poly20.south) .. controls +($-1*(beizer1)$) and +(0,0) .. (connecting00);
+		\draw[color=dred2, -] (poly21.south) .. controls +($-1*(beizer1)$) and +(0,0) .. (connecting01);
+		\draw[color=dred2, -] (poly30.north) .. controls +($(beizer1)$) and +(0,0) .. (connecting10);
+		\draw[color=dred2, -] (poly30.north) .. controls +($(beizer1)$) and +(0,0) .. (connecting11);
+		\draw[color=dred2, dashed] (connecting00) .. controls +(0.8,-0.5) and +(-0.8,0.25) .. (connecting10);
+		\draw[color=dred2, dashed] (connecting01) .. controls +(-1,-0.45) and +(0.8,0.18) .. (connecting11);
+
+		
+		\draw[->] (x0.south) -- (x1.north);
+		\draw[->] (x1.south) -- (x2.north);
+		\draw[->] (x2.south) -- (vdots.north);
+		\draw[->] ($(vdots.south) - (0, 0.1)$) -- (x3.north);
+
+		\coordinate (xshift) at (0.5, 0);
+		\draw[color=dgreen2, ->] (x0.south) .. controls +($-2*(beizer1)$) and +($2*(beizer1)$) .. ($(poly10.north) + (xshift)$);
+		\draw[color=dgreen2, ->] (x0.south) .. controls +($-2*(beizer1)$) and +($2.5*(beizer1)$) .. ($(poly11.north) + (xshift)$);
+		\draw[color=dgreen2, ->] (x0.south) .. controls +($-2*(beizer1)$) and +($4*(beizer1)$) .. ($(poly12.north) + 2*(xshift)$);
+		\draw[color=dgreen2, ->] (x0.south) .. controls +($-2*(beizer1)$) and +($4*(beizer1)$) .. ($(poly13.north) + 2*(xshift)$);
+
+		\draw[color=dgreen2, ->] (x1.south) .. controls +($-2*(beizer1)$) and +($2.5*(beizer1)$) .. ($(poly20.north) + 3*(xshift)$);
+		\draw[color=dgreen2, ->] (x1.south) .. controls +($-2*(beizer1)$) and +($4*(beizer1)$) .. ($(poly21.north) + 5*(xshift)$);
+
+		\draw[color=dgreen2, ->] (x2.south) .. controls +($-2*(beizer1)$) and +($2.5*(beizer1)$) .. ($(poly20.north |- vdots.north) + 2*(xshift) - (0, 0.1)$);
+		\draw[color=dgreen2, ->] (x2.south) .. controls +($-2*(beizer1)$) and +($4*(beizer1)$) .. ($(poly21.north |- vdots.north) + (xshift) - (0, 0.1)$);
+
+		\draw[color=dgreen2, ->] (vdots.south) .. controls +($-2*(beizer1)$) and +($3*(beizer1)$) .. ($(poly30.north) + 7.6*(xshift)$);
+
+		\coordinate (sqshift) at (-0.25, 0.1);
+		\node[scale=0.6] at ($(level0)!0.5!(level1) + (sqshift)$) {$(\cdot)^{2}$};
+		\node[scale=0.6] at ($(level1)!0.5!(level2) + (sqshift)$) {$(\cdot)^{2}$};
+		\node[scale=0.6] at ($(level2)!0.7!(vdots.north) + (sqshift)$) {$(\cdot)^{2}$};
+		\node[scale=0.6] at ($(vdots.south)!0.5!(level3) + (sqshift)$) {$(\cdot)^{2}$};
+
+
+	\end{tikzpicture}
+
+
+
+\end{document}
