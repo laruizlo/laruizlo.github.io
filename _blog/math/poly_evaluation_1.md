@@ -346,6 +346,5 @@ Further optimizations in the implementation can be achieved by manually handling
 however, this would require using another lower-level language. 
 Maybe on another day.
 
-**Do you have any feedback?**: Send me a message at [laruizlo [at] proton [dot] me](mailto:laruizlo@proton.me)
+**Do you have any feedback?**: Leave a comment or send me a message at [laruizlo [at] proton [dot] me](mailto:laruizlo@proton.me)
 
-[Back](./..)
