@@ -22,8 +22,9 @@ What I've learned and what I'm learning and my general thoughts about most thing
   {% endfor %}
 </ul>
 
-<!-- 
+
 ## Cryptography
+
 
 <ul>
   {% for entry in site.blog %}
@@ -32,9 +33,9 @@ What I've learned and what I'm learning and my general thoughts about most thing
 	    	<a href="{{ entry.url }}">{{ entry.title }}</a>
 	    </li>
 	{% endif %}
-  {% endfor %}
+	{% endfor %}
 </ul>
- -->
-<!-- Coming soon -->
+
+
 
 [Back](./..)

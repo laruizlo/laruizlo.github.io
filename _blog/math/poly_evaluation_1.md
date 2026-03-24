@@ -33,7 +33,7 @@ $\sum_{i=0}^{n} a_{i} v^{i} = p(v)$ by accumulating (adding) all the products $a
 def naive_polynomial_evaluation(coeffs, v):
 	powers_of_v = get_powers_of_v(v, len(coeffs)-1)
 	t = 0
-	for a in coeffs:
+	for i, a in enumerate(coeffs):
 		t += a * powers_of_v[i]  # = a_i * v^i
 	return t
 ```
@@ -71,7 +71,7 @@ $$
 
 In terms of memory usage, this algorithm is not much better---in fact, it is more wasteful than 
 almost any other approach.
-The lack of frugal memory is cause by the pre-computation of all the powers of $v$, which takes
+The lack of frugal memory is caused by the pre-computation of all the powers of $v$, which takes
 $(n+1) S$ space in memory, where $S$ is the size of the elements in the domain where $v$ is considered to be.
 
 ### Naive, but not so much
@@ -157,12 +157,12 @@ $$
 $$
 
 The computation then requires $n$ additions and $n$ multiplications.
-Moreover, it is know that this is the optimal number of multiplications required to evaluate a polynomial of degree $n$.
+Moreover, it is known that this is the optimal number of multiplications required to evaluate a polynomial of degree $n$.
 ```python
 # coeffs = [a_0, a_1, ..., a_n] is the list of coefficients of the polynomial
 def horners_method(coeffs, v):
 	t = coeffs[-1]   			# p_n(x) = a_{n}
-	for i in range(2: len(coeffs)): 
+	for i in range(2, len(coeffs)): 
 		t = coeffs[-i] + v * t  # = a_{n-i} + v (p_{n-i+1}) 
 	return t
 ```
@@ -177,7 +177,7 @@ The core idea behind Horner's method can be used in combination with a divide-an
 
 To simplify the description suppose that the degree of $p(x)$ is $2^{k}-1$, for some positive integer $k$.
 Then the number of coefficients of $p(x)$ is a power of two.
-In a similar say to the previous algorithm, observer that $x^{2^{k-1}}$ divides the second half of the polynomial.
+In a similar way to the previous algorithm, observe that $x^{2^{k-1}}$ divides the second half of the polynomial.
 Therefore, after factoring out $x^{2^{k-1}}$, we obtain a polynomial $p_{0,1}(x)$ whose degree is reduced by half, 
 as described in the following expression.
 
@@ -263,7 +263,7 @@ def get_squared_powers_of_v(v, k):
 		squared_powers_of_v.append(squared_powers_of_v[-1]**2)
 	return squared_powers_of_v
 ```
-Then we can proceed to compute the each of the linear combinations $p_{\ell, i}(v) + p_{\ell, i+1}(v)v^{2^{\ell}}$ in parallel at each level $\ell$.
+Then we can proceed to compute each of the linear combinations $p_{\ell, i}(v) + p_{\ell, i+1}(v)v^{2^{\ell}}$ in parallel at each level $\ell$.
 ```python
 # coeffs = [a_0, a_1, ..., a_n] is the list of coefficients of the polynomial
 from concurrent.futures import ThreadPoolExecutor
@@ -333,7 +333,7 @@ def estrins_method(coeffs, v):
 ```
 Running time is slightly harder to estimate, 
 as it depends on the number of available threads to perform the computation.
-In the ideal escenario, all linear combinations, as well as the next power of $v$,
+In the ideal scenario, all linear combinations, as well as the next power of $v$,
 are computed simultaneously at each level. 
 Therefore it is necessary to have $2^{k-1}$ threads open.
 In this case, it takes $k-1$ "steps" to obtain the final result, 
