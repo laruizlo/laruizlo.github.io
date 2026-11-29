@@ -10,6 +10,14 @@ highlighter: rouge
 show_downloads: false
 google_analytics: G-ZLK2GHB055
 color-scheme: auto
+exclude:
+  - deploy.sh
+  - deploy_local.sh
+  - script/
+  - jekyll-theme-minimalist.gemspec
+  - LICENSE
+  - "*.tex"
+
 plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
