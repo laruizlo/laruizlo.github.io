@@ -8,10 +8,10 @@ layout: default
 I'm a mathematician and cryptographer with particular interest in post-quantum cryptography, 
 fully homomorphic encryption and other privacy-enhancing technologies. 
 I obtained a masters degree and a PhD from the University of Waterloo, 
-where I had the priviledge to work under the direction of Dr. [David Jao](https://djao.math.uwaterloo.ca/).
+where I had the privilege to work under the direction of Dr. [David Jao](https://djao.math.uwaterloo.ca/).
 
 I've started a [blog](/blog) about the stuff I like.
-If you have any feedback, comments or suggestions, email me at [lauizlo [at] proton [dot] me](mailto:laruizlo@proton.me).
+If you have any feedback, comments or suggestions, email me at [laruizlo [at] proton [dot] me](mailto:laruizlo@proton.me).
 
 ## Publications
 
