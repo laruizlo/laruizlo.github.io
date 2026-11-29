@@ -3,3 +3,14 @@ _site
 .jekyll-cache
 .jekyll-metadata
 vendor
+
+# LaTeX build artifacts
+*.aux
+*.fls
+*.log
+*.fdb_latexmk
+*.dvi
+*.out
+*.synctex.gz
+texput.*
+pdflatex*.fls
