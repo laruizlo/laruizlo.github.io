@@ -17,9 +17,9 @@ However, finally it has been *solved*.
 
 The solution didn't impact my life or the lives of my family. Its confirmation really has nothing to do with cryptography, which is what I do now.
 
-That high spirit didn't last too long though. The day after, I started feeling a bit uneasy -- not because the problem was no longer within reach, but because it became *very clear in my bones* that solving math problems was no longer something unique to humans. Not only had the *[Erdosification](https://www.dpmms.cam.ac.uk/~wtg10/2cultures.pdf)* of math come to an end, but the mere concept of hardness of a mathematical problem had changed fundamentally.
-
 ![AI results in mathematics: 2026 highlights, a timeline from May to November 2026](most_important_problem/ai_math_2026_timeline.png)
+
+That high spirit didn't last too long though. The day after, I started feeling a bit uneasy -- not because the problem was no longer within reach, but because it became *very clear in my bones* that solving math problems was no longer something unique to humans. Not only had the *[Erdosification](https://www.dpmms.cam.ac.uk/~wtg10/2cultures.pdf)* of math come to an end, but the mere concept of hardness of a mathematical problem had changed fundamentally.
 
 And that has everything to do with cryptography.
 
