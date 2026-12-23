@@ -1,0 +1,300 @@
+{
+ "version": 1,
+ "last_digest": {
+  "site": "2026-12-23T20:24:25.581550+00:00"
+ },
+ "sources": {
+  "ePrint": {
+   "last_fetch": "2026-12-23T20:24:25.581550+00:00",
+   "error": null
+  },
+  "arXiv": {
+   "last_fetch": "2026-12-23T20:24:25.581550+00:00",
+   "error": null
+  }
+ },
+ "queue": {
+  "site": []
+ },
+ "seen": {
+  "eprint:2026/3551": {
+   "title": "One-Way Equivocable Encodings: Shorter Standard-Model Signatures from DDH and LWE without Lattice Trapdoors",
+   "authors": [
+    "Dario Catalano"
+   ],
+   "link": "https://eprint.iacr.org/2026/3551",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3543": {
+   "title": "Dovetail: Efficient Aggregation of ML-DSA Signatures",
+   "authors": [
+    "Alberto Centelles"
+   ],
+   "link": "https://eprint.iacr.org/2026/3543",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3534": {
+   "title": "Whiteout: Low-Overhead Statistical Zero Knowledge for Lattice-Based Succinct Arguments",
+   "authors": [
+    "Quang Dao"
+   ],
+   "link": "https://eprint.iacr.org/2026/3534",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3532": {
+   "title": "Commit Once, Prove Every Edit: Post-Quantum Image Provenance from Signed Lattice Commitments",
+   "authors": [
+    "Jipeng Zhang"
+   ],
+   "link": "https://eprint.iacr.org/2026/3532",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3528": {
+   "title": "Security Margins at Negligible Cost in FHE Bootstrapping with Sparse Secrets",
+   "authors": [
+    "Ilaria Chillotti"
+   ],
+   "link": "https://eprint.iacr.org/2026/3528",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3527": {
+   "title": "Clock Glitching based Fault Injection Attack on ML-KEM Key Generation",
+   "authors": [
+    "Rohit L"
+   ],
+   "link": "https://eprint.iacr.org/2026/3527",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3526": {
+   "title": "Variable Length Block Cipher Based on p-adic Continued Fractions",
+   "authors": [
+    "Manvi Upadhyay"
+   ],
+   "link": "https://eprint.iacr.org/2026/3526",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3525": {
+   "title": "Nonce-Respecting Forgeries on $\\textsf{COLM}_0$",
+   "authors": [
+    "Lili Tang"
+   ],
+   "link": "https://eprint.iacr.org/2026/3525",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3521": {
+   "title": "Inert Index-NFS: Single-Field Discrete Logarithms and a Kilobit Trapdoor in $\\mathbb{F}_{p^2}$",
+   "authors": [
+    "Oisin Robinson"
+   ],
+   "link": "https://eprint.iacr.org/2026/3521",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3518": {
+   "title": "When Delsarte meets Regev: a quantum algorithm for sampling dual points from Homogeneous spaces",
+   "authors": [
+    "Thomas Debris-Alazard"
+   ],
+   "link": "https://eprint.iacr.org/2026/3518",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3517": {
+   "title": "Cryptanalysis of Rotom",
+   "authors": [
+    "Hosein Hadipour"
+   ],
+   "link": "https://eprint.iacr.org/2026/3517",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3505": {
+   "title": "Cross-Correlation Attack on Rhyme Signature Scheme",
+   "authors": [
+    "Agapka Vigno Jean Gabriel"
+   ],
+   "link": "https://eprint.iacr.org/2026/3505",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3502": {
+   "title": "Certified List Decoding for Compact Lattice KEMs",
+   "authors": [
+    "Tianpei Lu"
+   ],
+   "link": "https://eprint.iacr.org/2026/3502",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3500": {
+   "title": "SIGNET: Signed, Sealed, Detached — A Signcryption Suite from Isogenies",
+   "authors": [
+    "Paulo L. Barreto"
+   ],
+   "link": "https://eprint.iacr.org/2026/3500",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3499": {
+   "title": "The Siegel parahoric Isogeny graph of principally polarized superspecial abelian varieties",
+   "authors": [
+    "Lam L. Pham"
+   ],
+   "link": "https://eprint.iacr.org/2026/3499",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3491": {
+   "title": "Small Cove, Steady Tide: CTIDH on 32-bit RISC-V Microcontrollers",
+   "authors": [
+    "Gustavo Banegas"
+   ],
+   "link": "https://eprint.iacr.org/2026/3491",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3490": {
+   "title": "High-Throughput GPU Implementation of Aigis-Sig with Dynamic Candidate Scheduling",
+   "authors": [
+    "Chenyang Zhao"
+   ],
+   "link": "https://eprint.iacr.org/2026/3490",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3489": {
+   "title": "A Geometric Approach to Provable Security in Symmetric Primitives",
+   "authors": [
+    "Chongxu Ren"
+   ],
+   "link": "https://eprint.iacr.org/2026/3489",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3482": {
+   "title": "CoBaLiOn-RS: Code-Based Linkably-Optional Ring Signatures",
+   "authors": [
+    "Tran Ngo"
+   ],
+   "link": "https://eprint.iacr.org/2026/3482",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3480": {
+   "title": "Public-Key Somewhat Homomorphic Encryption via Additive Homomorphism and Codes",
+   "authors": [
+    "Shweta Agrawal"
+   ],
+   "link": "https://eprint.iacr.org/2026/3480",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3478": {
+   "title": "Full-Density SIMD for Homomorphic Secret Sharing",
+   "authors": [
+    "Sunghyeon Jo"
+   ],
+   "link": "https://eprint.iacr.org/2026/3478",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3474": {
+   "title": "Adaptively Secure Attribute-Based Encryption for $\\mathsf{NC}^1$ and General Circuits from Lattices",
+   "authors": [
+    "George Lu"
+   ],
+   "link": "https://eprint.iacr.org/2026/3474",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3473": {
+   "title": "Hybrid Post-Quantum and Lightweight Cryptographic Framework for Next-Generation IoT Networks",
+   "authors": [
+    "Varun Shukla"
+   ],
+   "link": "https://eprint.iacr.org/2026/3473",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3469": {
+   "title": "Compact Adaptively-Secure Two-Round Lattice-based Threshold Signatures",
+   "authors": [
+    "Rutchathon Chairattana-Apirom"
+   ],
+   "link": "https://eprint.iacr.org/2026/3469",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3464": {
+   "title": "On the Hash Functions to Use in ZK-friendly Protocols Defined over Small Primes",
+   "authors": [
+    "Léo Perrin"
+   ],
+   "link": "https://eprint.iacr.org/2026/3464",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3462": {
+   "title": "Kloosterman Sum Sieving for Weak Curves in Isogeny Classes over Fields of Characteristics 2 and 3",
+   "authors": [
+    "Laurian G. Azebaze"
+   ],
+   "link": "https://eprint.iacr.org/2026/3462",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3458": {
+   "title": "Detailed Analysis of the Properties of Polocolo and Full-Round Distinguishers",
+   "authors": [
+    "Baptiste Daumen"
+   ],
+   "link": "https://eprint.iacr.org/2026/3458",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3457": {
+   "title": "Reusable-Input Two-Round MPC with Input-Succinct Communication from LWE",
+   "authors": [
+    "Damiano Abram"
+   ],
+   "link": "https://eprint.iacr.org/2026/3457",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3456": {
+   "title": "Improved Statistically Private Re-Randomization over Cyclotomic Rings with an Application to ZK-SNARGs",
+   "authors": [
+    "Nam Hoai Le"
+   ],
+   "link": "https://eprint.iacr.org/2026/3456",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "eprint:2026/3455": {
+   "title": "SQUID: Efficient Verifiable FHE Beyond RNS",
+   "authors": [
+    "Jules Dumezy"
+   ],
+   "link": "https://eprint.iacr.org/2026/3455",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  },
+  "arxiv:2612.35946": {
+   "title": "When Delsarte meets Regev: a quantum algorithm for sampling dual points from Homogeneous spaces",
+   "authors": [
+    "Thomas Debris-Alazard"
+   ],
+   "link": "https://arxiv.org/abs/2612.35946",
+   "is_paper": true,
+   "last_seen": "2026-12-23T20:24:25.581550+00:00"
+  }
+ }
+}
