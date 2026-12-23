@@ -13,7 +13,7 @@ What I've learned and what I'm learning and my general thoughts about most thing
 {% if days.size > 0 %}
 ## Morning Math
 
-New papers in cryptography, picked up every morning.
+New papers in cryptography and quantum algorithms, picked up every morning.
 
 <ul class="news-headlines">
   {% assign shown = 0 %}

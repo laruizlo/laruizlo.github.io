@@ -18,3 +18,48 @@ sources:
     categories: [cs.CR]
     channel: site
     filter: *topics
+
+  # Hexagon has no cryptography section, so this searches every subject. Plain "lattice" and
+  # "isogeny" would also bring in physics and number theory. Its licences vary by paper, so
+  # abstracts stay off.
+  - name: Hexagon
+    type: hexagon
+    feeds: [all]
+    channel: site
+    filter:
+      keywords:
+        any:
+          # cryptography
+          - cryptograph*
+          - cryptanaly*
+          - cryptosystem
+          - encryption
+          - post-quantum
+          - lattice-based
+          - isogeny-based
+          - supersingular isogeny
+          - learning with errors
+          - shortest vector problem
+          - discrete logarithm
+          - integer factorization
+          - integer factoring
+          - digital signature
+          - zero-knowledge
+          - hash function
+          - secret sharing
+          - multiparty computation
+          # quantum algorithms
+          - quantum algorithm*
+          - quantum speedup
+          - quantum advantage
+          - quantum circuit
+          - quantum complexity
+          - quantum query
+          - quantum walk
+          - quantum simulation
+          - Hamiltonian simulation
+          - quantum Fourier transform
+          - hidden subgroup
+          - amplitude amplification
+          - Grover
+          - Shor
