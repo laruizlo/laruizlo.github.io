@@ -1,0 +1,15 @@
+<script>
+  // Runs before the stylesheets so a saved choice applies without a flash.
+  (function (root) {
+    try {
+      var saved = localStorage.getItem("theme");
+      if (saved === "light" || saved === "dark") root.dataset.theme = saved;
+    } catch (e) { /* storage blocked: follow the device */ }
+
+    // The theme on screen: the visitor's choice, otherwise the device's.
+    window.siteTheme = function () {
+      return root.dataset.theme ||
+        (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    };
+  })(document.documentElement);
+</script>
