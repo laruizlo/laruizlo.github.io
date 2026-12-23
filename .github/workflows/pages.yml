@@ -3,6 +3,8 @@ name: Deploy site to GitHub Pages
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: "17 7 * * *" # after 06:00 UTC, when .morning-math/config.yml makes a digest due
   workflow_dispatch:
 
 permissions:
@@ -15,10 +17,42 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  news:
+    if: github.event_name != 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: laruizlo/morning-math
+          path: .morning-math/app
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v10.4.2
+      - name: Write today's digest
+        run: >
+          uv run --locked --no-dev --project .morning-math/app
+          morning-math run --config .morning-math/config.yml --state .morning-math/state.json
+      - name: Save it to the repository
+        run: |
+          mkdir -p _morning_math
+          git add _morning_math .morning-math/state.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "news: Morning Math digest"
+          git pull --rebase
+          git push
+
   build:
+    needs: news
+    if: ${{ !cancelled() }} # pushes skip the news, and a failed digest must not stop a deploy
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }} # includes the digest that was just saved
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.3"
@@ -33,6 +67,7 @@ jobs:
 
   deploy:
     needs: build
+    if: ${{ !cancelled() && needs.build.result == 'success' }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages

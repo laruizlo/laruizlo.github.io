@@ -14,3 +14,6 @@ vendor
 *.synctex.gz
 texput.*
 pdflatex*.fls
+
+# Checked out by the daily workflow
+.morning-math/app

@@ -9,6 +9,31 @@ category: main
 
 What I've learned and what I'm learning and my general thoughts about most things I like.
 
+{% assign days = site.morning_math | sort: "date" | reverse %}
+{% if days.size > 0 %}
+## Morning Math
+
+New papers in cryptography, picked up every morning.
+
+<ul class="news-headlines">
+  {% assign shown = 0 %}
+  {% for day in days %}
+    {% for item in day.items %}
+      {% if shown < 4 %}
+        <li>
+          <a href="{{ item.link | escape }}">{{ item.title | escape }}</a>
+          <small>{{ item.source | escape }}, {{ day.date | date: "%-d %B" }}</small>
+        </li>
+        {% assign shown = shown | plus: 1 %}
+      {% endif %}
+    {% endfor %}
+  {% endfor %}
+</ul>
+
+[All the news](/morning-math/)
+
+{% include news-math.html %}
+{% endif %}
 
 ## Math
 

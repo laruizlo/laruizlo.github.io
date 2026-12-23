@@ -21,13 +21,15 @@ exclude:
 plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
-  - jemoji
 
 # You can find fonts from https://iconify.design or https://fontawesome.com. Below is just an example illustrating how to use custom icons
 sidebar:
   - name: Blog
     icon: <i class="fa-solid fa-pen"></i>
     link: /blog/
+  - name: Morning Math
+    icon: <i class="fa-solid fa-newspaper"></i>
+    link: /morning-math/
   - name: GitHub
     icon: <i class="fa-brands fa-github"></i>
     link: https://github.com/laruizlo
@@ -63,3 +65,14 @@ collections:
   blog:
     output: true
     permanlink: /blog/:category/:name
+  # One file per day, written by .github/workflows/pages.yml
+  morning_math:
+    output: true
+    permalink: /morning-math/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: morning_math
+    values:
+      layout: digest

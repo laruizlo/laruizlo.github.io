@@ -1,0 +1,20 @@
+# What the Morning Math page shows. Every setting: https://github.com/laruizlo/morning-math
+# state.json, next to this file, remembers what was already shown.
+schedule: daily
+
+channels:
+  # Only arXiv's terms name abstracts as free to republish.
+  site: { type: markdown, path: _morning_math, abstracts: [arXiv] }
+
+sources:
+  - name: ePrint
+    type: iacr-eprint
+    channel: site
+    filter: &topics
+      keywords: { any: [lattice, isogeny, FHE, cryptanalysis], none: [survey] }
+
+  - name: arXiv
+    type: arxiv
+    categories: [cs.CR]
+    channel: site
+    filter: *topics

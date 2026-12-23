@@ -1,0 +1,11 @@
+---
+layout: default
+---
+
+<h1>Morning Math</h1>
+<h2>{{ page.date | date: "%A, %-d %B %Y" }}</h2>
+
+{% include news-items.html items=page.items %}
+{% include news-math.html %}
+
+<a href="{{ '/morning-math/' | relative_url }}">All the news</a>
