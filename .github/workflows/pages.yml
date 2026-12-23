@@ -29,7 +29,7 @@ jobs:
           repository: laruizlo/morning-math
           path: .morning-math/app
           persist-credentials: false
-      - uses: astral-sh/setup-uv@v7
+      - uses: astral-sh/setup-uv@v10.4.2
       - name: Write today's digest
         run: >
           uv run --locked --no-dev --project .morning-math/app
