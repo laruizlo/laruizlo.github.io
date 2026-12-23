@@ -62,7 +62,6 @@ GEM
       fiber-storage
     fiber-storage (1.0.1)
     forwardable-extended (2.6.0)
-    gemoji (4.1.0)
     google-protobuf (4.36.2)
       bigdecimal
       rake (~> 13.3)
@@ -85,9 +84,6 @@ GEM
       bigdecimal
       rake (~> 13.3)
     hashery (2.2.2)
-    html-pipeline (2.14.3)
-      activesupport (>= 2)
-      nokogiri (>= 1.4)
     html-proofer (5.2.3)
       addressable (~> 2.3)
       async (~> 2.1)
@@ -129,10 +125,6 @@ GEM
       jekyll (>= 3.7, < 5.0)
     jekyll-watch (2.2.1)
       listen (~> 3.0)
-    jemoji (0.13.0)
-      gemoji (>= 3, < 5)
-      html-pipeline (~> 2.2)
-      jekyll (>= 3.0, < 5.0)
     json (2.21.2)
     kramdown (2.6.1)
       rexml (>= 3.4.4)
@@ -279,7 +271,6 @@ DEPENDENCIES
   jekyll-seo-tag
   jekyll-sitemap
   jekyll-theme-minimalist!
-  jemoji
   kramdown-parser-gfm
   rubocop-github (>= 0.26, < 1.0)
   w3c_validators (~> 1.3)

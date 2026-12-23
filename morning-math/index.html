@@ -1,0 +1,27 @@
+---
+layout: default
+title: Morning Math
+description: New papers in cryptography, picked up every morning.
+---
+{% assign days = site.morning_math | sort: "date" | reverse %}
+<h1>Morning Math</h1>
+
+<p>New papers in cryptography, picked up every morning from <a href="https://eprint.iacr.org">IACR ePrint</a> and <a href="https://arxiv.org">arXiv</a> by <a href="https://github.com/laruizlo/morning-math">Morning Math</a>. They are chosen by keyword, not reviewed.</p>
+
+{% for day in days limit: 14 %}
+<h2><a class="news-day" href="{{ day.url | relative_url }}">{{ day.date | date: "%A, %-d %B %Y" }}</a></h2>
+{% include news-items.html items=day.items %}
+{% else %}
+<p>The first digest will appear here soon.</p>
+{% endfor %}
+
+{% if days.size > 14 %}
+<h2>Earlier</h2>
+<ul>
+  {% for day in days offset: 14 %}
+  <li><a href="{{ day.url | relative_url }}">{{ day.date | date: "%-d %B %Y" }}</a> <small>({{ day.items.size }})</small></li>
+  {% endfor %}
+</ul>
+{% endif %}
+
+{% include news-math.html %}

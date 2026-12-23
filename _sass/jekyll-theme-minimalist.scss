@@ -314,3 +314,38 @@ footer {
   }
 }
 
+
+// Morning Math
+ul.news {
+  list-style: none;
+  padding-left: 0;
+
+  li {
+    margin-bottom: 1.1em;
+  }
+
+  .news-title {
+    font-weight: 700;
+  }
+
+  .news-byline {
+    font-size: 0.9em;
+  }
+
+  summary {
+    cursor: pointer;
+    font-size: 0.9em;
+  }
+
+  details p {
+    margin: 0.4em 0 0;
+  }
+}
+
+.news-day {
+  color: inherit;
+}
+
+ul.news-headlines small {
+  white-space: nowrap;
+}

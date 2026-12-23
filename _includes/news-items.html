@@ -1,0 +1,16 @@
+<ul class="news">
+  {%- for item in include.items %}
+  <li>
+    <a class="news-title" href="{{ item.link | escape }}">{{ item.title | escape }}</a>
+    <div class="news-byline">
+      {{ item.authors | slice: 0, 4 | join: ", " | escape }}{% if item.authors.size > 4 %} and others{% endif %} &middot; {{ item.source | escape }}
+    </div>
+    {%- if item.abstract %}
+    <details>
+      <summary>Abstract</summary>
+      <p>{{ item.abstract | escape }}</p>
+    </details>
+    {%- endif %}
+  </li>
+  {%- endfor %}
+</ul>
