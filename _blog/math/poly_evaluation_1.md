@@ -338,7 +338,7 @@ are computed simultaneously at each level.
 Therefore it is necessary to have $2^{k-1}$ threads open.
 In this case, it takes $k-1$ "steps" to obtain the final result, 
 as pictured in the diagram below.
-![Estrin Evaluation Tree](estrin_tree/estrin_tree.png)
+![Estrin Evaluation Tree](estrin_tree/estrin_tree.png){: .dark-figure}
 
 > **A note on the implementation:** 
 The scripts above are merely prototypes meant for readability. 

@@ -7,32 +7,6 @@ bg -> background
 hvr -> hover
 */
 
-//colors
-:root {
-  //red
-  --code-d14:    #d14;
-  --code-aa0000: #aa0000;
-  --code-990000: #990000;
-  //cyan
-  --code-009999: #009999;
-  --code-008080: #008080;
-  --code-3c5d5d: #3c5d5d;
-  //green
-  --code-009926: #009926;
-  //pink
-  --code-990073: #990073;
-  --code-800080: #800080;
-  //purple
-  --code-445588: #445588;
-  //blue
-  --code-000080: #000080;
-  //grey
-  --code-aaaaaa: #aaaaaa;
-  --code-999999: #999999;
-  --code-888888: #888888;
-  --code-555555: #555555;
-}
-
 @mixin colors {  
   // buttons
   --L-a-text-hover-change: 0.8;//the number that --L-a-text gets changed by when it is hovered eg a button has 30% luminosity when left it luminosity is then timesed by 0.8 when the button is hovered
@@ -65,6 +39,9 @@ hvr -> hover
 }
 
 @mixin light-colors {
+  color-scheme: light;
+  --clr-graylink: #767676;
+  --dark-figure-filter: invert(1) hue-rotate(180deg);
   // buttons
   --L-a-text: 35%;
   --L-buttons-main-bg: 96%;
@@ -92,9 +69,28 @@ hvr -> hover
   --L-splitter-blockquote-and-section: 90%;//for elements like hr + blockquote
   --L-small-in-a: 47%;
   --L-table-header-and-dt: 27%; //more on dt's https://www.w3schools.com/tags/tryit.asp?filename=tryhtml_dd_test
+  // syntax highlighting
+  --syn-fg: #24292f;
+  --syn-keyword: #cf222e;
+  --syn-name: #953800;
+  --syn-tag: #116329;
+  --syn-constant: #0550ae;
+  --syn-heading: #0550ae;
+  --syn-string: #0a3069;
+  --syn-function: #8250df;
+  --syn-comment: #6e7781;
+  --syn-deleted: #82071e;
+  --syn-deleted-bg: #ffebe9;
+  --syn-inserted: #116329;
+  --syn-inserted-bg: #dafbe1;
+  --syn-error: #f6f8fa;
+  --syn-error-bg: #82071e;
 }
 
 @mixin dark-colors {
+color-scheme: dark;
+--clr-graylink: #bbb;
+--dark-figure-filter: none;
 // buttons
 --L-a-text: 60%;
 --L-buttons-main-bg: 17%;
@@ -121,4 +117,20 @@ hvr -> hover
 --L-bg: 10%;
 --L-small-in-a: 60%;
 --L-table-header-and-dt: 90%; //more on dt's https://www.w3schools.com/tags/tryit.asp?filename=tryhtml_dd_test
+// syntax highlighting
+--syn-fg: #c9d1d9;
+--syn-keyword: #ff7b72;
+--syn-name: #ffa657;
+--syn-tag: #7ee787;
+--syn-constant: #79c0ff;
+--syn-heading: #1f6feb;
+--syn-string: #a5d6ff;
+--syn-function: #d2a8ff;
+--syn-comment: #8b949e;
+--syn-deleted: #ffdcd7;
+--syn-deleted-bg: #67060c;
+--syn-inserted: #aff5b4;
+--syn-inserted-bg: #033a16;
+--syn-error: #f0f6fc;
+--syn-error-bg: #8e1519;
 }

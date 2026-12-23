@@ -28,20 +28,29 @@ layout: default
 {% endif %}
 
 
-<script src="https://giscus.app/client.js"
-        data-repo="laruizlo/laruizlo.github.io"
-        data-repo-id="R_kgDOP9-emg"
-        data-category="General"
-        data-category-id="DIC_kwDOP9-ems4CwZ-K"
-        data-mapping="pathname"
-        data-strict="0"
-        data-reactions-enabled="1"
-        data-emit-metadata="0"
-        data-input-position="bottom"
-        data-theme="noborder_dark"
-        data-lang="en"
-        crossorigin="anonymous"
-        async>
+<script>
+  // Comments load in the theme the page is showing; theme-toggle.html keeps them in sync.
+  (function () {
+    var script = document.createElement("script");
+    script.src = "https://giscus.app/client.js";
+    script.async = true;
+    script.crossOrigin = "anonymous";
+    var settings = {
+      "data-repo": "laruizlo/laruizlo.github.io",
+      "data-repo-id": "R_kgDOP9-emg",
+      "data-category": "General",
+      "data-category-id": "DIC_kwDOP9-ems4CwZ-K",
+      "data-mapping": "pathname",
+      "data-strict": "0",
+      "data-reactions-enabled": "1",
+      "data-emit-metadata": "0",
+      "data-input-position": "bottom",
+      "data-theme": window.siteTheme ? "noborder_" + window.siteTheme() : "noborder_{{ site.color-scheme }}",
+      "data-lang": "en"
+    };
+    for (var name in settings) script.setAttribute(name, settings[name]);
+    document.currentScript.after(script);
+  })();
 </script>
 
 <a href="../">Back to Blog</a>

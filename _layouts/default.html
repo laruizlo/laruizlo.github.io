@@ -12,7 +12,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <link rel="stylesheet" href="{{ '/assets/css/rouge-gh-dark.css' | relative_url }}">
+    {% if ColorScheme contains "auto" %}{% include theme-init.html %}{% endif %}
 
 {% seo %}
     <link rel="stylesheet" href="{{ '/assets/css/colors-ColorScheme.css?v=' | replace: 'ColorScheme', ColorScheme | append: site.github.build_revision | relative_url }}">
@@ -22,6 +22,7 @@
     {% include head-custom.html %}
   </head>
   <body>
+    {% if ColorScheme contains "auto" %}{% include theme-toggle.html %}{% endif %}
     <div class="wrapper">
       <div class="sidebar">
         <header>
