@@ -9,11 +9,11 @@
    "error": null
   },
   "arXiv": {
-   "last_fetch": "2026-12-24T13:21:15.087387+00:00",
+   "last_fetch": "2026-12-24T14:50:53.670611+00:00",
    "error": null
   },
   "Hexagon": {
-   "last_fetch": "2026-12-24T13:21:15.087387+00:00",
+   "last_fetch": "2026-12-24T14:50:53.670611+00:00",
    "error": null
   }
  },
@@ -325,7 +325,7 @@
    ],
    "link": "https://arxiv.org/abs/2612.38018",
    "is_paper": true,
-   "last_seen": "2026-12-24T13:21:15.087387+00:00"
+   "last_seen": "2026-12-24T14:50:53.670611+00:00"
   },
   "arxiv:2612.38191": {
    "title": "LaWMTS: Non-Interactive Lattice Stake Certificates with Verifier-Chosen Thresholds",
@@ -334,7 +334,7 @@
    ],
    "link": "https://arxiv.org/abs/2612.38191",
    "is_paper": true,
-   "last_seen": "2026-12-24T13:21:15.087387+00:00"
+   "last_seen": "2026-12-24T14:50:53.670611+00:00"
   },
   "hexagon:2612.07150": {
    "title": "Tight Quantum Query Bounds for Maximum Matching",
@@ -343,7 +343,7 @@
    ],
    "link": "https://hexagonmath.org/abs/2612.07150",
    "is_paper": true,
-   "last_seen": "2026-12-24T13:21:15.087387+00:00"
+   "last_seen": "2026-12-24T14:50:53.670611+00:00"
   },
   "hexagon:2612.07125": {
    "title": "Perfect Secret Sharing for Almost All Access Structures: One-Bit and Amortized Constructions",
@@ -352,7 +352,7 @@
    ],
    "link": "https://hexagonmath.org/abs/2612.07125",
    "is_paper": true,
-   "last_seen": "2026-12-24T13:21:15.087387+00:00"
+   "last_seen": "2026-12-24T14:50:53.670611+00:00"
   },
   "hexagon:2612.04214": {
    "title": "Almost-All Order-Four Tensor Isomorphism, Characteristic-Zero Odd-Order Inversion Obstructions, and Partitioned Order Reductions",
@@ -361,7 +361,7 @@
    ],
    "link": "https://hexagonmath.org/abs/2612.04214",
    "is_paper": true,
-   "last_seen": "2026-12-24T13:21:15.087387+00:00"
+   "last_seen": "2026-12-24T14:50:53.670611+00:00"
   },
   "hexagon:2612.07001": {
    "title": "All-Curves Fourfold Descent and Space-Halved Siegel-Theta Contraction for L[1/2, 2] ECDLP",
@@ -370,7 +370,7 @@
    ],
    "link": "https://hexagonmath.org/abs/2612.07001",
    "is_paper": true,
-   "last_seen": "2026-12-24T13:21:15.087387+00:00"
+   "last_seen": "2026-12-24T14:50:53.670611+00:00"
   },
   "hexagon:2612.06900": {
    "title": "Concrete Classical and 40-Qubit Hybrid L_l[1/2, 2] Budgets for secp256k1, NIST P-384, and P-521: Self-Dual Lattices, Four Simulation Barriers, and Prime-Field Obstructions",
@@ -379,7 +379,7 @@
    ],
    "link": "https://hexagonmath.org/abs/2612.06900",
    "is_paper": true,
-   "last_seen": "2026-12-24T13:21:15.087387+00:00"
+   "last_seen": "2026-12-24T14:50:53.670611+00:00"
   },
   "hexagon:2612.06763": {
    "title": "Functional Encryption for all Circuits and More from Learning with Errors",
@@ -388,7 +388,7 @@
    ],
    "link": "https://hexagonmath.org/abs/2612.06763",
    "is_paper": true,
-   "last_seen": "2026-12-24T13:21:15.087387+00:00"
+   "last_seen": "2026-12-24T14:50:53.670611+00:00"
   },
   "hexagon:2612.06869": {
    "title": "The Barnes–Wall lattices are the only lattices of rank at least 2 with a spanning 2-group P(X♯, X)",
