@@ -1,19 +1,19 @@
 {
  "version": 1,
  "last_digest": {
-  "site": "2026-12-24T13:21:15.087387+00:00"
+  "site": "2026-12-25T11:01:19.855834+00:00"
  },
  "sources": {
   "ePrint": {
-   "last_fetch": "2026-12-24T13:21:15.087387+00:00",
+   "last_fetch": "2026-12-25T11:01:19.855834+00:00",
    "error": null
   },
   "arXiv": {
-   "last_fetch": "2026-12-24T14:50:53.670611+00:00",
+   "last_fetch": "2026-12-25T11:01:19.855834+00:00",
    "error": null
   },
   "Hexagon": {
-   "last_fetch": "2026-12-24T14:50:53.670611+00:00",
+   "last_fetch": "2026-12-25T11:01:19.855834+00:00",
    "error": null
   }
  },
@@ -28,7 +28,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3551",
    "is_paper": true,
-   "last_seen": "2026-12-24T13:21:15.087387+00:00"
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
   },
   "eprint:2026/3543": {
    "title": "Dovetail: Efficient Aggregation of ML-DSA Signatures",
@@ -37,7 +37,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3543",
    "is_paper": true,
-   "last_seen": "2026-12-24T13:21:15.087387+00:00"
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
   },
   "eprint:2026/3534": {
    "title": "Whiteout: Low-Overhead Statistical Zero Knowledge for Lattice-Based Succinct Arguments",
@@ -46,7 +46,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3534",
    "is_paper": true,
-   "last_seen": "2026-12-24T13:21:15.087387+00:00"
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
   },
   "eprint:2026/3532": {
    "title": "Commit Once, Prove Every Edit: Post-Quantum Image Provenance from Signed Lattice Commitments",
@@ -55,7 +55,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3532",
    "is_paper": true,
-   "last_seen": "2026-12-24T13:21:15.087387+00:00"
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
   },
   "eprint:2026/3528": {
    "title": "Security Margins at Negligible Cost in FHE Bootstrapping with Sparse Secrets",
@@ -64,7 +64,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3528",
    "is_paper": true,
-   "last_seen": "2026-12-24T13:21:15.087387+00:00"
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
   },
   "eprint:2026/3527": {
    "title": "Clock Glitching based Fault Injection Attack on ML-KEM Key Generation",
@@ -73,7 +73,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3527",
    "is_paper": true,
-   "last_seen": "2026-12-24T13:21:15.087387+00:00"
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
   },
   "eprint:2026/3526": {
    "title": "Variable Length Block Cipher Based on p-adic Continued Fractions",
@@ -82,7 +82,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3526",
    "is_paper": true,
-   "last_seen": "2026-12-24T13:21:15.087387+00:00"
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
   },
   "eprint:2026/3525": {
    "title": "Nonce-Respecting Forgeries on $\\textsf{COLM}_0$",
@@ -91,7 +91,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3525",
    "is_paper": true,
-   "last_seen": "2026-12-24T13:21:15.087387+00:00"
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
   },
   "eprint:2026/3521": {
    "title": "Inert Index-NFS: Single-Field Discrete Logarithms and a Kilobit Trapdoor in $\\mathbb{F}_{p^2}$",
@@ -100,7 +100,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3521",
    "is_paper": true,
-   "last_seen": "2026-12-24T13:21:15.087387+00:00"
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
   },
   "eprint:2026/3518": {
    "title": "When Delsarte meets Regev: a quantum algorithm for sampling dual points from Homogeneous spaces",
@@ -109,7 +109,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3518",
    "is_paper": true,
-   "last_seen": "2026-12-24T13:21:15.087387+00:00"
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
   },
   "eprint:2026/3517": {
    "title": "Cryptanalysis of Rotom",
@@ -118,7 +118,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3517",
    "is_paper": true,
-   "last_seen": "2026-12-24T13:21:15.087387+00:00"
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
   },
   "eprint:2026/3505": {
    "title": "Cross-Correlation Attack on Rhyme Signature Scheme",
@@ -127,7 +127,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3505",
    "is_paper": true,
-   "last_seen": "2026-12-24T13:21:15.087387+00:00"
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
   },
   "eprint:2026/3502": {
    "title": "Certified List Decoding for Compact Lattice KEMs",
@@ -136,7 +136,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3502",
    "is_paper": true,
-   "last_seen": "2026-12-24T13:21:15.087387+00:00"
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
   },
   "eprint:2026/3500": {
    "title": "SIGNET: Signed, Sealed, Detached — A Signcryption Suite from Isogenies",
@@ -145,7 +145,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3500",
    "is_paper": true,
-   "last_seen": "2026-12-24T13:21:15.087387+00:00"
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
   },
   "eprint:2026/3499": {
    "title": "The Siegel parahoric Isogeny graph of principally polarized superspecial abelian varieties",
@@ -154,7 +154,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3499",
    "is_paper": true,
-   "last_seen": "2026-12-24T13:21:15.087387+00:00"
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
   },
   "eprint:2026/3491": {
    "title": "Small Cove, Steady Tide: CTIDH on 32-bit RISC-V Microcontrollers",
@@ -163,7 +163,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3491",
    "is_paper": true,
-   "last_seen": "2026-12-24T13:21:15.087387+00:00"
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
   },
   "eprint:2026/3490": {
    "title": "High-Throughput GPU Implementation of Aigis-Sig with Dynamic Candidate Scheduling",
@@ -172,7 +172,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3490",
    "is_paper": true,
-   "last_seen": "2026-12-24T13:21:15.087387+00:00"
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
   },
   "eprint:2026/3489": {
    "title": "A Geometric Approach to Provable Security in Symmetric Primitives",
@@ -181,7 +181,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3489",
    "is_paper": true,
-   "last_seen": "2026-12-24T13:21:15.087387+00:00"
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
   },
   "eprint:2026/3482": {
    "title": "CoBaLiOn-RS: Code-Based Linkably-Optional Ring Signatures",
@@ -307,7 +307,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3558",
    "is_paper": true,
-   "last_seen": "2026-12-24T13:21:15.087387+00:00"
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
   },
   "eprint:2026/3557": {
    "title": "Fully Homomorphic Encryption from Product Reed–Muller LPN",
@@ -316,7 +316,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3557",
    "is_paper": true,
-   "last_seen": "2026-12-24T13:21:15.087387+00:00"
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
   },
   "arxiv:2612.38018": {
    "title": "Reusable-Input Two-Round MPC with Input-Succinct Communication from LWE",
@@ -343,7 +343,7 @@
    ],
    "link": "https://hexagonmath.org/abs/2612.07150",
    "is_paper": true,
-   "last_seen": "2026-12-24T14:50:53.670611+00:00"
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
   },
   "hexagon:2612.07125": {
    "title": "Perfect Secret Sharing for Almost All Access Structures: One-Bit and Amortized Constructions",
@@ -352,7 +352,7 @@
    ],
    "link": "https://hexagonmath.org/abs/2612.07125",
    "is_paper": true,
-   "last_seen": "2026-12-24T14:50:53.670611+00:00"
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
   },
   "hexagon:2612.04214": {
    "title": "Almost-All Order-Four Tensor Isomorphism, Characteristic-Zero Odd-Order Inversion Obstructions, and Partitioned Order Reductions",
@@ -361,7 +361,7 @@
    ],
    "link": "https://hexagonmath.org/abs/2612.04214",
    "is_paper": true,
-   "last_seen": "2026-12-24T14:50:53.670611+00:00"
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
   },
   "hexagon:2612.07001": {
    "title": "All-Curves Fourfold Descent and Space-Halved Siegel-Theta Contraction for L[1/2, 2] ECDLP",
@@ -370,7 +370,7 @@
    ],
    "link": "https://hexagonmath.org/abs/2612.07001",
    "is_paper": true,
-   "last_seen": "2026-12-24T14:50:53.670611+00:00"
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
   },
   "hexagon:2612.06900": {
    "title": "Concrete Classical and 40-Qubit Hybrid L_l[1/2, 2] Budgets for secp256k1, NIST P-384, and P-521: Self-Dual Lattices, Four Simulation Barriers, and Prime-Field Obstructions",
@@ -379,7 +379,7 @@
    ],
    "link": "https://hexagonmath.org/abs/2612.06900",
    "is_paper": true,
-   "last_seen": "2026-12-24T14:50:53.670611+00:00"
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
   },
   "hexagon:2612.06763": {
    "title": "Functional Encryption for all Circuits and More from Learning with Errors",
@@ -388,7 +388,7 @@
    ],
    "link": "https://hexagonmath.org/abs/2612.06763",
    "is_paper": true,
-   "last_seen": "2026-12-24T14:50:53.670611+00:00"
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
   },
   "hexagon:2612.06869": {
    "title": "The Barnes–Wall lattices are the only lattices of rank at least 2 with a spanning 2-group P(X♯, X)",
@@ -551,6 +551,96 @@
    "link": "https://hexagonmath.org/abs/2612.05949",
    "is_paper": true,
    "last_seen": "2026-12-24T13:21:15.087387+00:00"
+  },
+  "eprint:2026/3578": {
+   "title": "Message-Private Homomorphic Lattice Encoding: Restricted Multiplication and Beyond",
+   "authors": [
+    "Liqiang Liu"
+   ],
+   "link": "https://eprint.iacr.org/2026/3578",
+   "is_paper": true,
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
+  },
+  "eprint:2026/3574": {
+   "title": "Attaching Edges In The Supersingular Isogeny Spine",
+   "authors": [
+    "Adam Shokokani"
+   ],
+   "link": "https://eprint.iacr.org/2026/3574",
+   "is_paper": true,
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
+  },
+  "eprint:2026/3562": {
+   "title": "Sieve: Honest-Majority Threshold ML-DSA via Oblivious Compaction of Rejection Checks",
+   "authors": [
+    "Jipeng Zhang"
+   ],
+   "link": "https://eprint.iacr.org/2026/3562",
+   "is_paper": true,
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
+  },
+  "eprint:2026/3561": {
+   "title": "zkDarkroom: Verifiable RAW Development, Multi-Hop Redaction, and Lossy Delivery for Photojournalism",
+   "authors": [
+    "Jipeng Zhang"
+   ],
+   "link": "https://eprint.iacr.org/2026/3561",
+   "is_paper": true,
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
+  },
+  "arxiv:2612.40922": {
+   "title": "Public Key Encryption from Subexponential Worst-Case Hardness of $n^{1/2-\\varepsilon}$-GapSVP, which is NP-Complete",
+   "authors": [
+    "Isaac M Hair"
+   ],
+   "link": "https://arxiv.org/abs/2612.40922",
+   "is_paper": true,
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
+  },
+  "arxiv:2612.41018": {
+   "title": "LPMGen: Generating Vectorized NTT-Based Polynomial Multipliers for Lattice Cryptography",
+   "authors": [
+    "Jieyu Zheng"
+   ],
+   "link": "https://arxiv.org/abs/2612.41018",
+   "is_paper": true,
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
+  },
+  "hexagon:2612.07032": {
+   "title": "Horizontal Shear Breaks the Force-Free Barrier in Solar Coronal Free Energy",
+   "authors": [
+    "Dave Goel"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.07032",
+   "is_paper": true,
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
+  },
+  "hexagon:2612.07359": {
+   "title": "$\\mathsf{QNC}^{0}_{f} = \\mathsf{QNC}^{1}$",
+   "authors": [
+    "Marten Folkertsma"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.07359",
+   "is_paper": true,
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
+  },
+  "hexagon:2612.07314": {
+   "title": "Non-Interactive Zero Knowledge for QMA",
+   "authors": [
+    "Omri Shmueli"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.07314",
+   "is_paper": true,
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
+  },
+  "hexagon:2612.07266": {
+   "title": "Tight Quantum Query Bounds for Minimum Cut and Multicut",
+   "authors": [
+    "Tianhang Lu"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.07266",
+   "is_paper": true,
+   "last_seen": "2026-12-25T11:01:19.855834+00:00"
   }
  }
 }
