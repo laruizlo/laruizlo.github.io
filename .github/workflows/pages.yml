@@ -4,7 +4,10 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "17 7 * * *" # after 06:00 UTC, when .morning-math/config.yml makes a digest due
+    # GitHub can delay or drop a scheduled run, so this tries hourly. The first run of the
+    # day publishes, and the later ones stop early. All are after 06:00 UTC, when
+    # .morning-math/config.yml makes a digest due.
+    - cron: "23 7-15 * * *"
   workflow_dispatch:
 
 permissions:
@@ -22,19 +25,33 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+    outputs:
+      saved: ${{ steps.save.outputs.saved }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }} # a delayed run must see a digest saved since it was queued
+      - name: Check whether today's digest is done
+        id: today
+        run: |
+          last=$(jq -r '.last_digest.site // ""' .morning-math/state.json 2>/dev/null || true)
+          if [ "${last%%T*}" = "$(date -u +%F)" ]; then echo "done=true" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/checkout@v7
+        if: steps.today.outputs.done != 'true'
         with:
           repository: laruizlo/morning-math
           path: .morning-math/app
           persist-credentials: false
       - uses: astral-sh/setup-uv@v10.4.2
+        if: steps.today.outputs.done != 'true'
       - name: Write today's digest
+        if: steps.today.outputs.done != 'true'
         run: >
           uv run --locked --no-dev --project .morning-math/app
           morning-math run --config .morning-math/config.yml --state .morning-math/state.json
       - name: Save it to the repository
+        id: save
+        if: steps.today.outputs.done != 'true'
         run: |
           mkdir -p _morning_math
           git add _morning_math .morning-math/state.json
@@ -44,10 +61,12 @@ jobs:
           git commit -m "news: Morning Math digest"
           git pull --rebase
           git push
+          echo "saved=true" >> "$GITHUB_OUTPUT"
 
   build:
     needs: news
-    if: ${{ !cancelled() }} # pushes skip the news, and a failed digest must not stop a deploy
+    # Pushes skip the news, and a failed digest must not stop them. A scheduled run deploys only new news.
+    if: ${{ !cancelled() && (github.event_name != 'schedule' || needs.news.outputs.saved == 'true') }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7

@@ -62,4 +62,5 @@ sources:
           - hidden subgroup
           - amplitude amplification
           - Grover
-          - Shor
+          - Shor's algorithm # not plain "Shor", which is also a relaxation in optimization
+          - Shor’s algorithm
