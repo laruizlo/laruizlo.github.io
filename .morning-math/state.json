@@ -1,19 +1,19 @@
 {
  "version": 1,
  "last_digest": {
-  "site": "2026-12-25T11:01:19.855834+00:00"
+  "site": "2026-12-26T13:01:06.578608+00:00"
  },
  "sources": {
   "ePrint": {
-   "last_fetch": "2026-12-25T11:01:19.855834+00:00",
+   "last_fetch": "2026-12-26T13:01:06.578608+00:00",
    "error": null
   },
   "arXiv": {
-   "last_fetch": "2026-12-25T11:01:19.855834+00:00",
+   "last_fetch": "2026-12-26T13:01:06.578608+00:00",
    "error": null
   },
   "Hexagon": {
-   "last_fetch": "2026-12-25T11:01:19.855834+00:00",
+   "last_fetch": "2026-12-26T13:01:06.578608+00:00",
    "error": null
   }
  },
@@ -28,7 +28,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3551",
    "is_paper": true,
-   "last_seen": "2026-12-25T11:01:19.855834+00:00"
+   "last_seen": "2026-12-26T13:01:06.578608+00:00"
   },
   "eprint:2026/3543": {
    "title": "Dovetail: Efficient Aggregation of ML-DSA Signatures",
@@ -37,7 +37,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3543",
    "is_paper": true,
-   "last_seen": "2026-12-25T11:01:19.855834+00:00"
+   "last_seen": "2026-12-26T13:01:06.578608+00:00"
   },
   "eprint:2026/3534": {
    "title": "Whiteout: Low-Overhead Statistical Zero Knowledge for Lattice-Based Succinct Arguments",
@@ -46,7 +46,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3534",
    "is_paper": true,
-   "last_seen": "2026-12-25T11:01:19.855834+00:00"
+   "last_seen": "2026-12-26T13:01:06.578608+00:00"
   },
   "eprint:2026/3532": {
    "title": "Commit Once, Prove Every Edit: Post-Quantum Image Provenance from Signed Lattice Commitments",
@@ -55,7 +55,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3532",
    "is_paper": true,
-   "last_seen": "2026-12-25T11:01:19.855834+00:00"
+   "last_seen": "2026-12-26T13:01:06.578608+00:00"
   },
   "eprint:2026/3528": {
    "title": "Security Margins at Negligible Cost in FHE Bootstrapping with Sparse Secrets",
@@ -64,7 +64,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3528",
    "is_paper": true,
-   "last_seen": "2026-12-25T11:01:19.855834+00:00"
+   "last_seen": "2026-12-26T13:01:06.578608+00:00"
   },
   "eprint:2026/3527": {
    "title": "Clock Glitching based Fault Injection Attack on ML-KEM Key Generation",
@@ -73,7 +73,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3527",
    "is_paper": true,
-   "last_seen": "2026-12-25T11:01:19.855834+00:00"
+   "last_seen": "2026-12-26T13:01:06.578608+00:00"
   },
   "eprint:2026/3526": {
    "title": "Variable Length Block Cipher Based on p-adic Continued Fractions",
@@ -82,7 +82,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3526",
    "is_paper": true,
-   "last_seen": "2026-12-25T11:01:19.855834+00:00"
+   "last_seen": "2026-12-26T13:01:06.578608+00:00"
   },
   "eprint:2026/3525": {
    "title": "Nonce-Respecting Forgeries on $\\textsf{COLM}_0$",
@@ -91,7 +91,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3525",
    "is_paper": true,
-   "last_seen": "2026-12-25T11:01:19.855834+00:00"
+   "last_seen": "2026-12-26T13:01:06.578608+00:00"
   },
   "eprint:2026/3521": {
    "title": "Inert Index-NFS: Single-Field Discrete Logarithms and a Kilobit Trapdoor in $\\mathbb{F}_{p^2}$",
@@ -307,7 +307,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3558",
    "is_paper": true,
-   "last_seen": "2026-12-25T11:01:19.855834+00:00"
+   "last_seen": "2026-12-26T13:01:06.578608+00:00"
   },
   "eprint:2026/3557": {
    "title": "Fully Homomorphic Encryption from Product Reed–Muller LPN",
@@ -316,7 +316,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3557",
    "is_paper": true,
-   "last_seen": "2026-12-25T11:01:19.855834+00:00"
+   "last_seen": "2026-12-26T13:01:06.578608+00:00"
   },
   "arxiv:2612.38018": {
    "title": "Reusable-Input Two-Round MPC with Input-Succinct Communication from LWE",
@@ -559,7 +559,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3578",
    "is_paper": true,
-   "last_seen": "2026-12-25T11:01:19.855834+00:00"
+   "last_seen": "2026-12-26T13:01:06.578608+00:00"
   },
   "eprint:2026/3574": {
    "title": "Attaching Edges In The Supersingular Isogeny Spine",
@@ -568,7 +568,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3574",
    "is_paper": true,
-   "last_seen": "2026-12-25T11:01:19.855834+00:00"
+   "last_seen": "2026-12-26T13:01:06.578608+00:00"
   },
   "eprint:2026/3562": {
    "title": "Sieve: Honest-Majority Threshold ML-DSA via Oblivious Compaction of Rejection Checks",
@@ -577,7 +577,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3562",
    "is_paper": true,
-   "last_seen": "2026-12-25T11:01:19.855834+00:00"
+   "last_seen": "2026-12-26T13:01:06.578608+00:00"
   },
   "eprint:2026/3561": {
    "title": "zkDarkroom: Verifiable RAW Development, Multi-Hop Redaction, and Lossy Delivery for Photojournalism",
@@ -586,7 +586,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3561",
    "is_paper": true,
-   "last_seen": "2026-12-25T11:01:19.855834+00:00"
+   "last_seen": "2026-12-26T13:01:06.578608+00:00"
   },
   "arxiv:2612.40922": {
    "title": "Public Key Encryption from Subexponential Worst-Case Hardness of $n^{1/2-\\varepsilon}$-GapSVP, which is NP-Complete",
@@ -613,7 +613,7 @@
    ],
    "link": "https://hexagonmath.org/abs/2612.07032",
    "is_paper": true,
-   "last_seen": "2026-12-25T11:01:19.855834+00:00"
+   "last_seen": "2026-12-26T13:01:06.578608+00:00"
   },
   "hexagon:2612.07359": {
    "title": "$\\mathsf{QNC}^{0}_{f} = \\mathsf{QNC}^{1}$",
@@ -641,6 +641,105 @@
    "link": "https://hexagonmath.org/abs/2612.07266",
    "is_paper": true,
    "last_seen": "2026-12-25T11:01:19.855834+00:00"
+  },
+  "eprint:2026/3614": {
+   "title": "A QROM security proof of (a variant of) SQIsign",
+   "authors": [
+    "Marius A. Aardal"
+   ],
+   "link": "https://eprint.iacr.org/2026/3614",
+   "is_paper": true,
+   "last_seen": "2026-12-26T13:01:06.578608+00:00"
+  },
+  "eprint:2026/3612": {
+   "title": "LPMGen: Generating Vectorized NTT-Based Polynomial Multipliers for Lattice Cryptography",
+   "authors": [
+    "Jieyu Zheng"
+   ],
+   "link": "https://eprint.iacr.org/2026/3612",
+   "is_paper": true,
+   "last_seen": "2026-12-26T13:01:06.578608+00:00"
+  },
+  "eprint:2026/3597": {
+   "title": "On Pseudorandom Correlation Functions for Vector-OLE from Random Oracles",
+   "authors": [
+    "Geoffroy Couteau"
+   ],
+   "link": "https://eprint.iacr.org/2026/3597",
+   "is_paper": true,
+   "last_seen": "2026-12-26T13:01:06.578608+00:00"
+  },
+  "eprint:2026/3593": {
+   "title": "Public-Key PCFs for All-But-One OT Correlations, and Applications",
+   "authors": [
+    "Amit Agarwal"
+   ],
+   "link": "https://eprint.iacr.org/2026/3593",
+   "is_paper": true,
+   "last_seen": "2026-12-26T13:01:06.578608+00:00"
+  },
+  "eprint:2026/3590": {
+   "title": "Fixed-Depth Lucas Primality Testing with Near-MR Soundness",
+   "authors": [
+    "ChihYun Chuang"
+   ],
+   "link": "https://eprint.iacr.org/2026/3590",
+   "is_paper": true,
+   "last_seen": "2026-12-26T13:01:06.578608+00:00"
+  },
+  "eprint:2026/3589": {
+   "title": "Iris: Asymmetric Two-Party ML-DSA Protocol",
+   "authors": [
+    "Li Yao"
+   ],
+   "link": "https://eprint.iacr.org/2026/3589",
+   "is_paper": true,
+   "last_seen": "2026-12-26T13:01:06.578608+00:00"
+  },
+  "eprint:2026/3587": {
+   "title": "Implications of Anthropic's Quantum Advances to Noncyclotomic Binomial Field Lattices",
+   "authors": [
+    "Charanjit S. Jutla"
+   ],
+   "link": "https://eprint.iacr.org/2026/3587",
+   "is_paper": true,
+   "last_seen": "2026-12-26T13:01:06.578608+00:00"
+  },
+  "eprint:2026/3585": {
+   "title": "Birds of a Feather Fold Together",
+   "authors": [
+    "Prashanth Ramakrishna"
+   ],
+   "link": "https://eprint.iacr.org/2026/3585",
+   "is_paper": true,
+   "last_seen": "2026-12-26T13:01:06.578608+00:00"
+  },
+  "hexagon:2612.08351": {
+   "title": "Strong shift equivalence is decidable and an SSE-based zero-knowledge identification",
+   "authors": [
+    "Ruijun Wang"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.08351",
+   "is_paper": true,
+   "last_seen": "2026-12-26T13:01:06.578608+00:00"
+  },
+  "hexagon:2612.08225": {
+   "title": "EFI Pairs from Weak EFI Pairs",
+   "authors": [
+    "Taiga Hiroka"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.08225",
+   "is_paper": true,
+   "last_seen": "2026-12-26T13:01:06.578608+00:00"
+  },
+  "hexagon:2612.07922": {
+   "title": "Mirror-Symmetric Red–Blue Colorings First Force Three Equally Spaced Reds or 29 Equally Spaced Blues at Length 811",
+   "authors": [
+    "Dave Goel"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.07922",
+   "is_paper": true,
+   "last_seen": "2026-12-26T13:01:06.578608+00:00"
   }
  }
 }
