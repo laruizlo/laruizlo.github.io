@@ -1,19 +1,19 @@
 {
  "version": 1,
  "last_digest": {
-  "site": "2026-12-27T14:40:47.384922+00:00"
+  "site": "2026-12-28T17:56:39.200079+00:00"
  },
  "sources": {
   "ePrint": {
-   "last_fetch": "2026-12-27T14:40:47.384922+00:00",
+   "last_fetch": "2026-12-28T17:56:39.200079+00:00",
    "error": null
   },
   "arXiv": {
-   "last_fetch": "2026-12-27T14:40:47.384922+00:00",
+   "last_fetch": "2026-12-28T17:56:39.200079+00:00",
    "error": null
   },
   "Hexagon": {
-   "last_fetch": "2026-12-27T14:40:47.384922+00:00",
+   "last_fetch": "2026-12-28T17:56:39.200079+00:00",
    "error": null
   }
  },
@@ -28,7 +28,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3551",
    "is_paper": true,
-   "last_seen": "2026-12-27T14:40:47.384922+00:00"
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
   },
   "eprint:2026/3543": {
    "title": "Dovetail: Efficient Aggregation of ML-DSA Signatures",
@@ -37,7 +37,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3543",
    "is_paper": true,
-   "last_seen": "2026-12-27T14:40:47.384922+00:00"
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
   },
   "eprint:2026/3534": {
    "title": "Whiteout: Low-Overhead Statistical Zero Knowledge for Lattice-Based Succinct Arguments",
@@ -307,7 +307,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3558",
    "is_paper": true,
-   "last_seen": "2026-12-27T14:40:47.384922+00:00"
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
   },
   "eprint:2026/3557": {
    "title": "Fully Homomorphic Encryption from Product Reed–Muller LPN",
@@ -316,7 +316,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3557",
    "is_paper": true,
-   "last_seen": "2026-12-27T14:40:47.384922+00:00"
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
   },
   "arxiv:2612.38018": {
    "title": "Reusable-Input Two-Round MPC with Input-Succinct Communication from LWE",
@@ -559,7 +559,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3578",
    "is_paper": true,
-   "last_seen": "2026-12-27T14:40:47.384922+00:00"
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
   },
   "eprint:2026/3574": {
    "title": "Attaching Edges In The Supersingular Isogeny Spine",
@@ -568,7 +568,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3574",
    "is_paper": true,
-   "last_seen": "2026-12-27T14:40:47.384922+00:00"
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
   },
   "eprint:2026/3562": {
    "title": "Sieve: Honest-Majority Threshold ML-DSA via Oblivious Compaction of Rejection Checks",
@@ -577,7 +577,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3562",
    "is_paper": true,
-   "last_seen": "2026-12-27T14:40:47.384922+00:00"
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
   },
   "eprint:2026/3561": {
    "title": "zkDarkroom: Verifiable RAW Development, Multi-Hop Redaction, and Lossy Delivery for Photojournalism",
@@ -586,7 +586,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3561",
    "is_paper": true,
-   "last_seen": "2026-12-27T14:40:47.384922+00:00"
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
   },
   "arxiv:2612.40922": {
    "title": "Public Key Encryption from Subexponential Worst-Case Hardness of $n^{1/2-\\varepsilon}$-GapSVP, which is NP-Complete",
@@ -649,7 +649,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3614",
    "is_paper": true,
-   "last_seen": "2026-12-27T14:40:47.384922+00:00"
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
   },
   "eprint:2026/3612": {
    "title": "LPMGen: Generating Vectorized NTT-Based Polynomial Multipliers for Lattice Cryptography",
@@ -658,7 +658,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3612",
    "is_paper": true,
-   "last_seen": "2026-12-27T14:40:47.384922+00:00"
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
   },
   "eprint:2026/3597": {
    "title": "On Pseudorandom Correlation Functions for Vector-OLE from Random Oracles",
@@ -667,7 +667,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3597",
    "is_paper": true,
-   "last_seen": "2026-12-27T14:40:47.384922+00:00"
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
   },
   "eprint:2026/3593": {
    "title": "Public-Key PCFs for All-But-One OT Correlations, and Applications",
@@ -676,7 +676,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3593",
    "is_paper": true,
-   "last_seen": "2026-12-27T14:40:47.384922+00:00"
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
   },
   "eprint:2026/3590": {
    "title": "Fixed-Depth Lucas Primality Testing with Near-MR Soundness",
@@ -685,7 +685,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3590",
    "is_paper": true,
-   "last_seen": "2026-12-27T14:40:47.384922+00:00"
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
   },
   "eprint:2026/3589": {
    "title": "Iris: Asymmetric Two-Party ML-DSA Protocol",
@@ -694,7 +694,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3589",
    "is_paper": true,
-   "last_seen": "2026-12-27T14:40:47.384922+00:00"
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
   },
   "eprint:2026/3587": {
    "title": "Implications of Anthropic's Quantum Advances to Noncyclotomic Binomial Field Lattices",
@@ -703,7 +703,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3587",
    "is_paper": true,
-   "last_seen": "2026-12-27T14:40:47.384922+00:00"
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
   },
   "eprint:2026/3585": {
    "title": "Birds of a Feather Fold Together",
@@ -712,7 +712,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3585",
    "is_paper": true,
-   "last_seen": "2026-12-27T14:40:47.384922+00:00"
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
   },
   "hexagon:2612.08351": {
    "title": "Strong shift equivalence is decidable and an SSE-based zero-knowledge identification",
@@ -748,7 +748,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3637",
    "is_paper": true,
-   "last_seen": "2026-12-27T14:40:47.384922+00:00"
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
   },
   "eprint:2026/3635": {
    "title": "Improved Preimage Attacks on 4- and 5-Round SHA-3: Combining Internal Differentials with Linear Structures",
@@ -757,7 +757,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3635",
    "is_paper": true,
-   "last_seen": "2026-12-27T14:40:47.384922+00:00"
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
   },
   "eprint:2026/3634": {
    "title": "Low-Space Quantum Circuits for Binary Elliptic-Curve Discrete Logarithms",
@@ -766,7 +766,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3634",
    "is_paper": true,
-   "last_seen": "2026-12-27T14:40:47.384922+00:00"
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
   },
   "eprint:2026/3629": {
    "title": "Linear Cryptanalysis of the Reversed Many-to-One Alternating Moduli Weak PRF",
@@ -775,7 +775,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3629",
    "is_paper": true,
-   "last_seen": "2026-12-27T14:40:47.384922+00:00"
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
   },
   "eprint:2026/3627": {
    "title": "A Single Secret-Weighted Sum for Batched HSS, aHMAC, and One-Bit Garbling",
@@ -784,7 +784,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3627",
    "is_paper": true,
-   "last_seen": "2026-12-27T14:40:47.384922+00:00"
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
   },
   "eprint:2026/3624": {
    "title": "PQ-SAE: A Hybrid Post-Quantum Handshake for WPA3-SAE",
@@ -793,7 +793,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3624",
    "is_paper": true,
-   "last_seen": "2026-12-27T14:40:47.384922+00:00"
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
   },
   "eprint:2026/3596": {
    "title": "Performance Analysis of Additional Signatures for Post-Quantum Cryptography",
@@ -802,7 +802,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3596",
    "is_paper": true,
-   "last_seen": "2026-12-27T14:40:47.384922+00:00"
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
   },
   "hexagon:2612.09113": {
    "title": "An exact classical-label–noisy-carrier tradeoff for a four-row prepare-and-measure task",
@@ -947,6 +947,177 @@
    "link": "https://hexagonmath.org/abs/2612.08397",
    "is_paper": true,
    "last_seen": "2026-12-27T14:40:47.384922+00:00"
+  },
+  "hexagon:2612.10407": {
+   "title": "More Problems Complete for Statistical Zero Knowledge",
+   "authors": [
+    "Chris Peikert"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.10407",
+   "is_paper": true,
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
+  },
+  "hexagon:2612.10247": {
+   "title": "Partial-Overlap Representation-Tree Reductions and a Four-Pillar Complexity Anatomy of Non-Homomorphic Elliptic Pair Predicates",
+   "authors": [
+    "T.J. Barton"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.10247",
+   "is_paper": true,
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
+  },
+  "hexagon:2612.09741": {
+   "title": "Exact Volterra-Jensen Kangaroo Infimum, Diffusion-Mixing Jump Scaling, and Zero-Divergence 3-Pass Stream-Compacted SIMT GPU Solver",
+   "authors": [
+    "T.J. Barton"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.09741",
+   "is_paper": true,
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
+  },
+  "hexagon:2612.09562": {
+   "title": "Quotient-Native Non-Reversible Pollard-Rho Mixing and Standard-Model Optimal Collision Bounds",
+   "authors": [
+    "Saurabh Kumar"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.09562",
+   "is_paper": true,
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
+  },
+  "hexagon:2612.10175": {
+   "title": "Existence and Algebraic Constructions of Absolutely Maximally Entangled States",
+   "authors": [
+    "Xi Ge"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.10175",
+   "is_paper": true,
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
+  },
+  "hexagon:2612.09212": {
+   "title": "From Statistical Difference to Causal Distance: Multi-Bit $k$-Cut Coupling, SZK Collapse, and the PSPACE Frontier",
+   "authors": [
+    "Sebastian Ben Daniel"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.09212",
+   "is_paper": true,
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
+  },
+  "hexagon:2612.09869": {
+   "title": "Exact Cost of Reversing an Unknown Unitary and Resetting the Memory",
+   "authors": [
+    "Ranyiliu Chen"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.09869",
+   "is_paper": true,
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
+  },
+  "hexagon:2612.09571": {
+   "title": "The Advantage of Classical Communication in Quantum Circuit Cutting",
+   "authors": [
+    "Yifeng Li"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.09571",
+   "is_paper": true,
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
+  },
+  "hexagon:2612.09610": {
+   "title": "Non-Interactive Classical Verification of QMA in the Plain Model",
+   "authors": [
+    "Alper Cakan"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.09610",
+   "is_paper": true,
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
+  },
+  "hexagon:2612.09573": {
+   "title": "Exact quantum memory with a hidden loading set: The maximum-matching law",
+   "authors": [
+    "John Tripodo"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.09573",
+   "is_paper": true,
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
+  },
+  "hexagon:2612.09370": {
+   "title": "An unconditional effective twisted-class one-norm engine for third-scale integer factorization: Landau-Page matching, leading-factor genus cancellation, and applications to L_N[1/3, 8.70] and L_N[1/3, 7.25]",
+   "authors": [
+    "Artur Korb"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.09370",
+   "is_paper": true,
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
+  },
+  "hexagon:2612.09206": {
+   "title": "Global Algebraic, Height, and CM Obstructions for Finite-Field Discrete Logarithms Beyond the $n \\asymp (\\ln p / \\ln\\ln p)^2$ Threshold",
+   "authors": [
+    "Anonymous"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.09206",
+   "is_paper": true,
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
+  },
+  "hexagon:2612.06843": {
+   "title": "When May a Committee Sign? Vote-attached lower bounds and post-decision lattice and hash quorum signatures for BFT consensus",
+   "authors": [
+    "Ember Arlynx"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.06843",
+   "is_paper": true,
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
+  },
+  "hexagon:2612.06774": {
+   "title": "A Clearing Price Without a Book: Leak-free batch auctions across single and coupled markets, inside-MPC fill clamping, and shielded settlement",
+   "authors": [
+    "Ember Arlynx"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.06774",
+   "is_paper": true,
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
+  },
+  "hexagon:2612.08668": {
+   "title": "Hamming Approximation of Unique 3-SAT Solutions at Half the Length with Inverse Square Root Advantage",
+   "authors": [
+    "Yifeng Li"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.08668",
+   "is_paper": true,
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
+  },
+  "hexagon:2612.06771": {
+   "title": "Threshold Release Without a Ceremony: Committed ML-KEM key schedules, and their secrecy when corruption follows the ciphertext",
+   "authors": [
+    "Ember Arlynx"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.06771",
+   "is_paper": true,
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
+  },
+  "hexagon:2612.08881": {
+   "title": "Curve-Fiber Reduction, Tame Arrangement Cohomology Vanishing, and the Unconditional Multi-Limb Tower Beyond p^{5/16} on secp256k1",
+   "authors": [
+    "T.J. Barton"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.08881",
+   "is_paper": true,
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
+  },
+  "hexagon:2612.08796": {
+   "title": "Exponential T-count hardness and stabilizer rank from syndrome decoding",
+   "authors": [
+    "Yan Ru Pei"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.08796",
+   "is_paper": true,
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
+  },
+  "hexagon:2612.07414": {
+   "title": "Explicit Root-Defect Ideals for Unrestricted Border Arithmetic Circuits, Log-Free Schatten-Moment and Character-Correlation Bounds, and Effective N^{1/6}-Regime Threshold-Circuit Lower Bounds on Prime-Order Elliptic Curves",
+   "authors": [
+    "T.J. Barton"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.07414",
+   "is_paper": true,
+   "last_seen": "2026-12-28T17:56:39.200079+00:00"
   }
  }
 }
