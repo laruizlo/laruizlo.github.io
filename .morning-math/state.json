@@ -1,19 +1,19 @@
 {
  "version": 1,
  "last_digest": {
-  "site": "2026-12-30T08:11:55.570162+00:00"
+  "site": "2026-12-31T08:12:05.385094+00:00"
  },
  "sources": {
   "ePrint": {
-   "last_fetch": "2026-12-30T08:11:55.570162+00:00",
+   "last_fetch": "2026-12-31T08:12:05.385094+00:00",
    "error": null
   },
   "arXiv": {
-   "last_fetch": "2026-12-30T08:11:55.570162+00:00",
+   "last_fetch": "2026-12-31T08:12:05.385094+00:00",
    "error": null
   },
   "Hexagon": {
-   "last_fetch": "2026-12-30T08:11:55.570162+00:00",
+   "last_fetch": "2026-12-31T08:12:05.385094+00:00",
    "error": null
   }
  },
@@ -748,7 +748,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3637",
    "is_paper": true,
-   "last_seen": "2026-12-30T08:11:55.570162+00:00"
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
   },
   "eprint:2026/3635": {
    "title": "Improved Preimage Attacks on 4- and 5-Round SHA-3: Combining Internal Differentials with Linear Structures",
@@ -757,7 +757,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3635",
    "is_paper": true,
-   "last_seen": "2026-12-30T08:11:55.570162+00:00"
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
   },
   "eprint:2026/3634": {
    "title": "Low-Space Quantum Circuits for Binary Elliptic-Curve Discrete Logarithms",
@@ -766,7 +766,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3634",
    "is_paper": true,
-   "last_seen": "2026-12-30T08:11:55.570162+00:00"
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
   },
   "eprint:2026/3629": {
    "title": "Linear Cryptanalysis of the Reversed Many-to-One Alternating Moduli Weak PRF",
@@ -775,7 +775,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3629",
    "is_paper": true,
-   "last_seen": "2026-12-30T08:11:55.570162+00:00"
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
   },
   "eprint:2026/3627": {
    "title": "A Single Secret-Weighted Sum for Batched HSS, aHMAC, and One-Bit Garbling",
@@ -784,7 +784,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3627",
    "is_paper": true,
-   "last_seen": "2026-12-30T08:11:55.570162+00:00"
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
   },
   "eprint:2026/3624": {
    "title": "PQ-SAE: A Hybrid Post-Quantum Handshake for WPA3-SAE",
@@ -793,7 +793,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3624",
    "is_paper": true,
-   "last_seen": "2026-12-30T08:11:55.570162+00:00"
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
   },
   "eprint:2026/3596": {
    "title": "Performance Analysis of Additional Signatures for Post-Quantum Cryptography",
@@ -1279,7 +1279,7 @@
    ],
    "link": "https://hexagonmath.org/abs/2612.11925",
    "is_paper": true,
-   "last_seen": "2026-12-30T08:11:55.570162+00:00"
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
   },
   "hexagon:2612.11448": {
    "title": "Computational Secret Sharing for Monotone Circuits Implies One-Way Functions",
@@ -1307,6 +1307,303 @@
    "link": "https://hexagonmath.org/abs/2612.11398",
    "is_paper": true,
    "last_seen": "2026-12-30T08:11:55.570162+00:00"
+  },
+  "eprint:2026/3712": {
+   "title": "How Symmetric Are the Closest Lattice Points? A Geometric Problem Complete for SZK",
+   "authors": [
+    "Chris Peikert"
+   ],
+   "link": "https://eprint.iacr.org/2026/3712",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "eprint:2026/3711": {
+   "title": "Direct-Box Zero-Shell Elliptic Curve Logarithms and Quartic-Jet Crossovers",
+   "authors": [
+    "Nick Sullivan"
+   ],
+   "link": "https://eprint.iacr.org/2026/3711",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "eprint:2026/3709": {
+   "title": "SoK: Post-Quantum Electronic Voting",
+   "authors": [
+    "Diego F. Aranha"
+   ],
+   "link": "https://eprint.iacr.org/2026/3709",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "eprint:2026/3704": {
+   "title": "Fully Homomorphic Encryption from Ideal-SVP without Assuming Circular Security",
+   "authors": [
+    "Keewoo Lee"
+   ],
+   "link": "https://eprint.iacr.org/2026/3704",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "eprint:2026/3703": {
+   "title": "When SASCA Meets FFT: A Single-Trace Side-Channel Attack on Fixed-Point Falcon FFT",
+   "authors": [
+    "Zihao Xin"
+   ],
+   "link": "https://eprint.iacr.org/2026/3703",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "eprint:2026/3697": {
+   "title": "Multi-Depth Frobenius Meet-in-the-Middle Cryptanalysis: Single-Key Recovery on 11-Round AES-192 and Full-Round AES-256",
+   "authors": [
+    "Bohua Wei"
+   ],
+   "link": "https://eprint.iacr.org/2026/3697",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "eprint:2026/3695": {
+   "title": "Two-Round Lattice-Based Threshold Signatures with Single-Column Dual Simulation",
+   "authors": [
+    "Bingqian Liu"
+   ],
+   "link": "https://eprint.iacr.org/2026/3695",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "eprint:2026/3685": {
+   "title": "Computing Short Lattice Bases in Matrix Multiplication Time",
+   "authors": [
+    "Jianwei Li"
+   ],
+   "link": "https://eprint.iacr.org/2026/3685",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "eprint:2026/3682": {
+   "title": "Counterexamples to All-Product LWE Underlying Diamond iO",
+   "authors": [
+    "Alan Joel"
+   ],
+   "link": "https://eprint.iacr.org/2026/3682",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "eprint:2026/3679": {
+   "title": "A Deterministic LLL-type Reduction Algorithm with Condition-Number-Free Bit Complexity",
+   "authors": [
+    "Jianwei Li"
+   ],
+   "link": "https://eprint.iacr.org/2026/3679",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "eprint:2026/3672": {
+   "title": "Efficient and Compact Full-Domain Functional Bootstrapping via Subring Folding",
+   "authors": [
+    "Han Xia"
+   ],
+   "link": "https://eprint.iacr.org/2026/3672",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "eprint:2026/3669": {
+   "title": "Obscura-PQ: Security Analysis and On-Chain Verification of a Lattice-Based Linkable Ring Signature on the Algorand Blockchain",
+   "authors": [
+    "Navid Azimi"
+   ],
+   "link": "https://eprint.iacr.org/2026/3669",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "eprint:2026/3662": {
+   "title": "Post-Quantum Cryptography: Taxonomy and Terms",
+   "authors": [
+    "Ashish Kundu"
+   ],
+   "link": "https://eprint.iacr.org/2026/3662",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "eprint:2026/3657": {
+   "title": "Glapoty and gt-Pegasis: Gram Matrix Methods for Constant-Time-Friendly Ideal-to-Isogeny Translation with Short Chains",
+   "authors": [
+    "Hyeonhak Kim"
+   ],
+   "link": "https://eprint.iacr.org/2026/3657",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "arxiv:2612.49159": {
+   "title": "Simplicity: A Filtered LFSR Stream Cipher for Hybrid Homomorphic Encryption",
+   "authors": [
+    "Antonio Guimar\\~aes"
+   ],
+   "link": "https://arxiv.org/abs/2612.49159",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "hexagon:2612.12004": {
+   "title": "The uniform chart law is optimal at every place",
+   "authors": [
+    "Dakota Charles Baker"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.12004",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "hexagon:2612.12772": {
+   "title": "Source mutual information near the ideal real-quantum simulation threshold",
+   "authors": [
+    "Lin Tao"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.12772",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "hexagon:2612.12684": {
+   "title": "Universal Rationalization and Integral Common Realizability of Entropy-Optimal Secret Sharing",
+   "authors": [
+    "Chunqing Liu"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.12684",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "hexagon:2612.12685": {
+   "title": "Quantum algorithms for planted travelling salesman instances,\\\\ in the plane and in logarithmic dimension",
+   "authors": [
+    "Omar Shehab"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.12685",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "hexagon:2612.12624": {
+   "title": "Infinite deficiency indices for the third cosine mode of the $\\mathcal{W}_3$ field at $c=2$",
+   "authors": [
+    "Kachon Ng"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.12624",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "hexagon:2612.12553": {
+   "title": "Strong and weak unitary designs from local random circuits on graphs",
+   "authors": [
+    "Júlia Barberà-Rodríguez"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.12553",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "hexagon:2612.12554": {
+   "title": "A Uniform Finite-Volume Spectral Gap for SU(2) Yang--Mills Theory in 2+1 Dimensions",
+   "authors": [
+    "Yu Tong"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.12554",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "hexagon:2612.12502": {
+   "title": "Near-cubic quantum simulation of many-electron Coulomb dynamics",
+   "authors": [
+    "Mingrui Jing"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.12502",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "hexagon:2612.12491": {
+   "title": "Optimal Number of Queries for Deterministic and Exact Unitary Transposition",
+   "authors": [
+    "Lei Zhang"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.12491",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "hexagon:2612.11700": {
+   "title": "Disproving BHT 4/27 Quantum Collision Optimality via Wave-BHT, Breaking 8/45 via Output-Symmetric Potentials, and Sharp QROM Bounds at SHA-384 Parameters",
+   "authors": [
+    "Jonas Hertner"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.11700",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "hexagon:2612.08876": {
+   "title": "Division-Free Resultants, Cyclic-Arc Voronoi Subset-Sum Bounds, and Algebraic Syzygies on Elliptic Curves",
+   "authors": [
+    "T.J. Barton"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.08876",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "hexagon:2612.12193": {
+   "title": "Fixed Secret Sizes in Graph Secret Sharing: Entropy Gaps Under Imperfect Recovery and Privacy",
+   "authors": [
+    "Junho Yeo"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.12193",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "hexagon:2612.12192": {
+   "title": "Optimal Entropy Ratios and Secret Support Sizes on Cactus Graphs",
+   "authors": [
+    "Junho Yeo"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.12192",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "hexagon:2612.12190": {
+   "title": "Fixed Secret Sizes in Entropy-Optimal Secret Sharing on Substituted Trees",
+   "authors": [
+    "Junho Yeo"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.12190",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "hexagon:2612.12188": {
+   "title": "A Perfect-Power Criterion for Entropy-Optimal Secret Sharing on Forests",
+   "authors": [
+    "Junho Yeo"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.12188",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "hexagon:2612.12158": {
+   "title": "Tight Quantum Query Bounds for\\\\[5pt] All-Pairs Minimum Cut and Maximum Flow",
+   "authors": [
+    "Tianhang Lu"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.12158",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "hexagon:2612.12147": {
+   "title": "Quadratic Quantum Query Complexity of Hamiltonicity and Exact Metric TSP",
+   "authors": [
+    "Tianhang Lu"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.12147",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "hexagon:2612.12107": {
+   "title": "Worst-Case Ambiguity and Implication Testing for Random Subgroups",
+   "authors": [
+    "Yangcheng Li"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.12107",
+   "is_paper": true,
+   "last_seen": "2026-12-31T08:12:05.385094+00:00"
   }
  }
 }
