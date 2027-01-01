@@ -1,19 +1,19 @@
 {
  "version": 1,
  "last_digest": {
-  "site": "2026-12-31T08:12:05.385094+00:00"
+  "site": "2027-01-01T08:11:59.486996+00:00"
  },
  "sources": {
   "ePrint": {
-   "last_fetch": "2026-12-31T08:12:05.385094+00:00",
+   "last_fetch": "2027-01-01T08:11:59.486996+00:00",
    "error": null
   },
   "arXiv": {
-   "last_fetch": "2026-12-31T08:12:05.385094+00:00",
+   "last_fetch": "2027-01-01T08:11:59.486996+00:00",
    "error": null
   },
   "Hexagon": {
-   "last_fetch": "2026-12-31T08:12:05.385094+00:00",
+   "last_fetch": "2027-01-01T08:11:59.486996+00:00",
    "error": null
   }
  },
@@ -748,7 +748,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3637",
    "is_paper": true,
-   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
   },
   "eprint:2026/3635": {
    "title": "Improved Preimage Attacks on 4- and 5-Round SHA-3: Combining Internal Differentials with Linear Structures",
@@ -757,7 +757,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3635",
    "is_paper": true,
-   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
   },
   "eprint:2026/3634": {
    "title": "Low-Space Quantum Circuits for Binary Elliptic-Curve Discrete Logarithms",
@@ -766,7 +766,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3634",
    "is_paper": true,
-   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
   },
   "eprint:2026/3629": {
    "title": "Linear Cryptanalysis of the Reversed Many-to-One Alternating Moduli Weak PRF",
@@ -775,7 +775,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3629",
    "is_paper": true,
-   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
   },
   "eprint:2026/3627": {
    "title": "A Single Secret-Weighted Sum for Batched HSS, aHMAC, and One-Bit Garbling",
@@ -784,7 +784,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3627",
    "is_paper": true,
-   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
   },
   "eprint:2026/3624": {
    "title": "PQ-SAE: A Hybrid Post-Quantum Handshake for WPA3-SAE",
@@ -793,7 +793,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3624",
    "is_paper": true,
-   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
   },
   "eprint:2026/3596": {
    "title": "Performance Analysis of Additional Signatures for Post-Quantum Cryptography",
@@ -1315,7 +1315,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3712",
    "is_paper": true,
-   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
   },
   "eprint:2026/3711": {
    "title": "Direct-Box Zero-Shell Elliptic Curve Logarithms and Quartic-Jet Crossovers",
@@ -1324,7 +1324,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3711",
    "is_paper": true,
-   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
   },
   "eprint:2026/3709": {
    "title": "SoK: Post-Quantum Electronic Voting",
@@ -1333,7 +1333,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3709",
    "is_paper": true,
-   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
   },
   "eprint:2026/3704": {
    "title": "Fully Homomorphic Encryption from Ideal-SVP without Assuming Circular Security",
@@ -1342,7 +1342,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3704",
    "is_paper": true,
-   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
   },
   "eprint:2026/3703": {
    "title": "When SASCA Meets FFT: A Single-Trace Side-Channel Attack on Fixed-Point Falcon FFT",
@@ -1351,7 +1351,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3703",
    "is_paper": true,
-   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
   },
   "eprint:2026/3697": {
    "title": "Multi-Depth Frobenius Meet-in-the-Middle Cryptanalysis: Single-Key Recovery on 11-Round AES-192 and Full-Round AES-256",
@@ -1360,7 +1360,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3697",
    "is_paper": true,
-   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
   },
   "eprint:2026/3695": {
    "title": "Two-Round Lattice-Based Threshold Signatures with Single-Column Dual Simulation",
@@ -1369,7 +1369,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3695",
    "is_paper": true,
-   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
   },
   "eprint:2026/3685": {
    "title": "Computing Short Lattice Bases in Matrix Multiplication Time",
@@ -1378,7 +1378,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3685",
    "is_paper": true,
-   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
   },
   "eprint:2026/3682": {
    "title": "Counterexamples to All-Product LWE Underlying Diamond iO",
@@ -1387,7 +1387,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3682",
    "is_paper": true,
-   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
   },
   "eprint:2026/3679": {
    "title": "A Deterministic LLL-type Reduction Algorithm with Condition-Number-Free Bit Complexity",
@@ -1396,7 +1396,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3679",
    "is_paper": true,
-   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
   },
   "eprint:2026/3672": {
    "title": "Efficient and Compact Full-Domain Functional Bootstrapping via Subring Folding",
@@ -1405,7 +1405,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3672",
    "is_paper": true,
-   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
   },
   "eprint:2026/3669": {
    "title": "Obscura-PQ: Security Analysis and On-Chain Verification of a Lattice-Based Linkable Ring Signature on the Algorand Blockchain",
@@ -1414,7 +1414,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3669",
    "is_paper": true,
-   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
   },
   "eprint:2026/3662": {
    "title": "Post-Quantum Cryptography: Taxonomy and Terms",
@@ -1423,7 +1423,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3662",
    "is_paper": true,
-   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
   },
   "eprint:2026/3657": {
    "title": "Glapoty and gt-Pegasis: Gram Matrix Methods for Constant-Time-Friendly Ideal-to-Isogeny Translation with Short Chains",
@@ -1432,7 +1432,7 @@
    ],
    "link": "https://eprint.iacr.org/2026/3657",
    "is_paper": true,
-   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
   },
   "arxiv:2612.49159": {
    "title": "Simplicity: A Filtered LFSR Stream Cipher for Hybrid Homomorphic Encryption",
@@ -1450,7 +1450,7 @@
    ],
    "link": "https://hexagonmath.org/abs/2612.12004",
    "is_paper": true,
-   "last_seen": "2026-12-31T08:12:05.385094+00:00"
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
   },
   "hexagon:2612.12772": {
    "title": "Source mutual information near the ideal real-quantum simulation threshold",
@@ -1604,6 +1604,105 @@
    "link": "https://hexagonmath.org/abs/2612.12107",
    "is_paper": true,
    "last_seen": "2026-12-31T08:12:05.385094+00:00"
+  },
+  "eprint:2026/3722": {
+   "title": "Discrete-Gaussian Leftover Hash Lemma and its Applications, Revisited",
+   "authors": [
+    "Haoxiang Jin"
+   ],
+   "link": "https://eprint.iacr.org/2026/3722",
+   "is_paper": true,
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
+  },
+  "eprint:2026/3721": {
+   "title": "Qlahoti: Faster Ideal-to-Isogeny Translation via Hurwitz GCDs",
+   "authors": [
+    "Kaizhan Lin"
+   ],
+   "link": "https://eprint.iacr.org/2026/3721",
+   "is_paper": true,
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
+  },
+  "eprint:2026/3720": {
+   "title": "Unifying and Improving Round-Based Geometric Differential-Linear Cryptanalysis",
+   "authors": [
+    "Shenghu Hu"
+   ],
+   "link": "https://eprint.iacr.org/2026/3720",
+   "is_paper": true,
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
+  },
+  "eprint:2026/3718": {
+   "title": "Key Recovery from Noise Refreshing in Diamond iO",
+   "authors": [
+    "Jiseung Kim"
+   ],
+   "link": "https://eprint.iacr.org/2026/3718",
+   "is_paper": true,
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
+  },
+  "arxiv:2612.50193": {
+   "title": "Scalable Private Top-$k$ Retrieval via Rank-Based Selection",
+   "authors": [
+    "Jae-yun Kim"
+   ],
+   "link": "https://arxiv.org/abs/2612.50193",
+   "is_paper": true,
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
+  },
+  "hexagon:2701.00279": {
+   "title": "Quantum Entanglement Cost and One-Way Distillation Rates Are Noncomputable",
+   "authors": [
+    "Dave Goel"
+   ],
+   "link": "https://hexagonmath.org/abs/2701.00279",
+   "is_paper": true,
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
+  },
+  "hexagon:2701.00231": {
+   "title": "Public-Key Unclonable Encryption from Plain LWE for Unbounded Polynomial Batches",
+   "authors": [
+    "Qian Peng"
+   ],
+   "link": "https://hexagonmath.org/abs/2701.00231",
+   "is_paper": true,
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
+  },
+  "hexagon:2612.13410": {
+   "title": "Quantum Jacobi transforms from a constant number of Fourier transforms",
+   "authors": [
+    "Trong Duong"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.13410",
+   "is_paper": true,
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
+  },
+  "hexagon:2612.13479": {
+   "title": "Canonical Labeling of Random Linear Codes",
+   "authors": [
+    "Alexander Schmidhuber"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.13479",
+   "is_paper": true,
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
+  },
+  "hexagon:2612.12047": {
+   "title": "FR (Function‑of‑R) Decoupling‑by‑Bisection Framework: Discrete Dynamical Analysis of the Collatz Map",
+   "authors": [
+    "Fei Ren"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.12047",
+   "is_paper": true,
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
+  },
+  "hexagon:2612.10689": {
+   "title": "Asymptotically Optimal Quantum Fiat-Shamir, 128-Bit QROM Collision Bounds for 384-Bit Digests, and Certified 49-Byte Merkle Thresholds",
+   "authors": [
+    "Jonas Hertner"
+   ],
+   "link": "https://hexagonmath.org/abs/2612.10689",
+   "is_paper": true,
+   "last_seen": "2027-01-01T08:11:59.486996+00:00"
   }
  }
 }
